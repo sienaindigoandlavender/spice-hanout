@@ -7,7 +7,7 @@ arabic: "جوزة الطيب"
 darija: "gouza"
 hour: "evening"
 blends: [sweet-tagine, ras-el-hanout, spiced-coffee]
-related: [cinnamon, head-of-the-shop, black-pepper]
+related: [cinnamon, head-of-the-shop, black-pepper, clove]
 ---
 The spice seller picks a nutmeg out of the sack, shakes it by his ear to show it is a good one, and drops it into your palm. It is heavier than it looks, brown and wrinkled like a walnut that has been out in the sun. At home you take the small side of the grater to it, and after a few strokes the whole kitchen smells warm and a little like a Christmas pudding.
 

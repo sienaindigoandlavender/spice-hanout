@@ -7,7 +7,7 @@ arabic: "قاقلة"
 darija: "qaqula"
 hour: "morning"
 blends: [spiced-coffee, golden-hour, ras-el-hanout]
-related: [head-of-the-shop, cinnamon, ginger]
+related: [head-of-the-shop, cinnamon, ginger, clove]
 ---
 Behind the counter of an old café, a man splits a green pod with his thumbnail and tips the black seeds into the coffee before the water goes in. Nobody watching could tell you the proportions. By the time the pot comes to the table the whole room smells of it, sweet and cool at once, like eucalyptus that grew up in a bakery.
 
