@@ -7,7 +7,7 @@ arabic: "فطور"
 darija: "ftour"
 hour: "morning"
 blends: [golden-hour, spiced-coffee]
-related: [three-meals, tea-poured-from-a-height, bread-round-the-plate, cumin]
+related: [three-meals, tea-poured-from-a-height, bread-round-the-plate, cumin, khlii-on-the-roof]
 ---
 The woman behind the counter has her hands in a bowl of oil, and she is not sparing it. She pulls a ball of dough from the tray, presses it flat on the marble until you can almost read through it, scatters a little semolina over it and folds it into a square. Then she folds the square again, and flattens it again, and it goes onto the hot griddle beside six others already turning gold. Her shop is about the size of a wardrobe: a counter, a skillet, a stack of paper, one more woman at the back doing the same thing. A schoolboy hands over a coin or two and walks off with his msemen folded in paper, shiny with butter and honey, eating it before he reaches the corner.
 
