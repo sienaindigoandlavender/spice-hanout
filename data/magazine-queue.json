@@ -9,7 +9,6 @@
     { "slug": "the-mills-of-chichaoua", "angle": "The Saadian sugar ruins by the oued Chichaoua and in the Souss around Taroudant: water-driven mills of the late 16th century, eighteen working by 1600, quiet by about 1610 (Rosenberger, Hesperis-Tamuda 2017). Blends: sweet-tagine." }
   ],
   "spices": [
-    { "slug": "oregano", "angle": "Origanum compactum, the other zaatar of the Middle Atlas and the Rif, now also grown by cooperatives near Khenifra; how it differs from thyme in the pot. Blends: moroccan-zaatar." },
     { "slug": "orange-blossom", "angle": "Zhar: bitter orange flowers distilled into the water sprinkled on guests and stirred into pastries and tea. Blends: dusk." },
     { "slug": "long-pepper", "angle": "The catkin-shaped pepper the Romans prized before black, still a show-off name in a good ras el hanout. Blends: ras-el-hanout." },
     { "slug": "allspice", "angle": "Allspice in a good ras el hanout: the Caribbean berry that smells of clove, cinnamon and nutmeg at once, and how it reached the souk. Blends: ras-el-hanout." },
@@ -38,7 +37,8 @@
     "Mint and lemon verbena tea for after lunch (Dusk)",
     "Djaj mqualli, golden chicken with white pepper, preserved lemon and green olives (Golden Hour)",
     "Spiced coffee sweetened with a chip off the sugar loaf, for the morning (Spiced Coffee)",
-    "White beans cooked down with a few strips of khlii and its fat (Kemoun)"
+    "White beans cooked down with a few strips of khlii and its fat (Kemoun)",
+    "Winter tea with a sprig of mountain oregano beside the mint (Moroccan Zaatar)"
   ],
   "done": [
     { "slug": "the-second-helping", "kind": "stories", "date": "2026-11-03" },
@@ -78,6 +78,7 @@
     { "slug": "caraway", "kind": "spices", "date": "2026-11-27" },
     { "slug": "the-attar", "kind": "stories", "date": "2026-11-28" },
     { "slug": "clove", "kind": "spices", "date": "2026-11-29" },
-    { "slug": "khlii-on-the-roof", "kind": "stories", "date": "2026-11-30" }
+    { "slug": "khlii-on-the-roof", "kind": "stories", "date": "2026-11-30" },
+    { "slug": "oregano", "kind": "spices", "date": "2026-12-01" }
   ]
 }
