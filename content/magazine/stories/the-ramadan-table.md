@@ -7,7 +7,7 @@ arabic: "رمضان"
 darija: "ramdan"
 hour: "evening"
 blends: [golden-hour, kemoun, sweet-tagine]
-related: [why-we-eat-from-one-dish, three-meals, tea-poured-from-a-height]
+related: [why-we-eat-from-one-dish, three-meals, tea-poured-from-a-height, the-harira-stall]
 ---
 The soup goes on in the middle of the afternoon. A woman stands at the stove with the shutters half closed, stirring lentils and chickpeas into tomato, a little lamb at the bottom of the pot, a fistful of chopped parsley and coriander and celery leaves going in after. By four o'clock the smell has left the kitchen and gone out into the derb, where it meets the same smell coming out of every other kitchen on the street. Nobody has eaten since before sunrise. Nobody will until the sun goes down.
 

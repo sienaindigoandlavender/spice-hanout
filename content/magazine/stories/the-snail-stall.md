@@ -6,7 +6,7 @@ tint: "#7A5A3A"
 darija: "babbouche"
 hour: "evening"
 blends: [moroccan-zaatar, dusk]
-related: [the-spice-souk-at-dusk, wild-thyme, three-meals]
+related: [the-spice-souk-at-dusk, wild-thyme, three-meals, the-harira-stall]
 ---
 The man behind the cauldron does not look up. He dips a long wooden ladle into the pot, lifts it dripping, tips a heap of small striped shells into a bowl and tops it with broth until it nearly spills. A toothpick goes in last, standing upright among the snails like a flag. The bowl passes over the counter, a coin passes back, and the next hand is already out.
 

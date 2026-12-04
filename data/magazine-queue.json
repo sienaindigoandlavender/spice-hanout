@@ -7,7 +7,6 @@
     { "slug": "the-gazelle-horns", "angle": "Kaab el ghazal: the almond and rosewater crescents relatives bake weeks before a wedding, and the Almohad-era dough with anise (Yabiladi, 2025). Blends: sweet-tagine.", "note": "Skipped 2026-12-02: already told in stories/the-wedding-feast. Needs a fresh angle or cut." },
     { "slug": "the-mokhfia", "angle": "The glazed couscous bowl of Fez: Harvard Art Museums holds an 18th-century red earthenware mokhfia painted with a pomegranate in blue, yellow and green; the grain piled over it, the picture eaten back into view. Blends: ras-el-hanout, sweet-tagine.", "note": "Skipped 2026-12-02: already told in stories/the-keskas-and-the-potter. Needs a fresh angle or cut." },
     { "slug": "the-mills-of-chichaoua", "angle": "The Saadian sugar ruins by the oued Chichaoua and in the Souss around Taroudant: water-driven mills of the late 16th century, eighteen working by 1600, quiet by about 1610 (Rosenberger, Hesperis-Tamuda 2017). Blends: sweet-tagine.", "note": "Skipped 2026-12-02: already told in stories/the-sugar-loaf. Needs a fresh angle or cut." },
-    { "slug": "the-harira-stall", "angle": "Street harira at Jemaa el-Fna and the medina soup counters on winter evenings: a bowl with dates and chebakia beside it, ladled from vats. Check stall facts this run. Blends: golden-hour, kemoun." },
     { "slug": "the-sfenj-man", "angle": "The morning sfenj fryer: rings of dough dropped into oil, threaded on a palm frond to carry home, eaten with sugar or honey alongside tea. Verify on reliable sources. Blends: spiced-coffee, golden-hour." }
   ],
   "spices": [
@@ -40,7 +39,8 @@
     "Djaj mqualli, golden chicken with white pepper, preserved lemon and green olives (Golden Hour)",
     "Spiced coffee sweetened with a chip off the sugar loaf, for the morning (Spiced Coffee)",
     "White beans cooked down with a few strips of khlii and its fat (Kemoun)",
-    "Winter tea with a sprig of mountain oregano beside the mint (Moroccan Zaatar)"
+    "Winter tea with a sprig of mountain oregano beside the mint (Moroccan Zaatar)",
+    "Evening harira finished with the tadouira ribbon, lemon and dates on the side (Golden Hour)"
   ],
   "done": [
     { "slug": "the-second-helping", "kind": "stories", "date": "2026-11-03" },
@@ -82,6 +82,7 @@
     { "slug": "clove", "kind": "spices", "date": "2026-11-29" },
     { "slug": "khlii-on-the-roof", "kind": "stories", "date": "2026-11-30" },
     { "slug": "oregano", "kind": "spices", "date": "2026-12-01" },
-    { "slug": "the-snail-stall", "kind": "stories", "date": "2026-12-02" }
+    { "slug": "the-snail-stall", "kind": "stories", "date": "2026-12-02" },
+    { "slug": "the-harira-stall", "kind": "stories", "date": "2026-12-04" }
   ]
 }
