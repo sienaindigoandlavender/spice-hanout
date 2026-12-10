@@ -2,6 +2,9 @@
 // English is the default: the shop is for US and UK expats first, French by courtesy (Jacqueline, 10 Dec 2026).
 import type { Locale } from "./shop";
 
+/** The French version is parked until the English shop is done: no switch, no hreflang, not in the sitemap, noindex. Flip to true to open it. */
+export const SHOW_FR = false;
+
 const PAIRS: [string, string][] = [["/", "/fr"], ["/basket", "/fr/panier"], ["/shipping", "/fr/livraison"]];
 
 export function localeOf(path: string): Locale {

@@ -6,7 +6,7 @@ import { DELIVERY_FEE_DH, FREE_DELIVERY_OVER_DH } from "@/lib/shop";
 export const metadata: Metadata = {
   title: "Delivery and payment",
   description: `Spice Hanout delivers in Marrakech: ${DELIVERY_FEE_DH} DH, free over ${FREE_DELIVERY_OVER_DH} DH. Cash on delivery, prices in dirhams with all taxes included.`,
-  alternates: { canonical: "/shipping", languages: { en: "/shipping", fr: "/fr/livraison" } },
+  alternates: { canonical: "/shipping" },
 };
 
 export default function Shipping() {

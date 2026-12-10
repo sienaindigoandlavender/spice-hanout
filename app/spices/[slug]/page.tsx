@@ -10,7 +10,7 @@ export const generateStaticParams = () => SHELF_ITEMS.map((b) => ({ slug: b.hand
 export async function generateMetadata({ params }: { params: Promise<{ slug: string }> }): Promise<Metadata> {
   const { slug } = await params;
   const b = shelfItem(slug);
-  return b ? { title: `${b.name}, ${b.weight}`, description: b.line, alternates: { canonical: `/spices/${slug}`, languages: { en: `/spices/${slug}`, fr: `/fr/epices/${slug}` } } } : {};
+  return b ? { title: `${b.name}, ${b.weight}`, description: b.line, alternates: { canonical: `/spices/${slug}` } } : {};
 }
 
 export default async function Spice({ params }: { params: Promise<{ slug: string }> }) {
