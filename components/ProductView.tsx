@@ -5,8 +5,8 @@ import { AddButton } from "./Basket";
 import ShelfCard from "./ShelfCard";
 
 const T = {
-  fr: { back: "Épices du monde", inside: "Dedans", use: "Comment l'utiliser", delivery: "Livraison", deliveryLine: `À Marrakech, ${DELIVERY_FEE_DH} DH, offerte dès ${FREE_DELIVERY_OVER_DH} DH. Vous payez en espèces au livreur.`, more: "Sur la même étagère", read: "Dans le magazine (en anglais)" },
-  en: { back: "Spices of the world", inside: "Inside", use: "How to use it", delivery: "Delivery", deliveryLine: `In Marrakech, ${DELIVERY_FEE_DH} DH, free over ${FREE_DELIVERY_OVER_DH} DH. You pay the courier in cash.`, more: "On the same shelf", read: "In the magazine" },
+  fr: { back: "Épices du monde", inside: "Dedans", use: "Comment l'utiliser", delivery: "Livraison", deliveryLine: `À Marrakech, ${DELIVERY_FEE_DH} DH, offerte dès ${FREE_DELIVERY_OVER_DH} DH. En espèces au livreur, ou par carte en ligne.`, more: "Sur la même étagère", read: "Dans le magazine (en anglais)" },
+  en: { back: "Spices of the world", inside: "Inside", use: "How to use it", delivery: "Delivery", deliveryLine: `In Marrakech, ${DELIVERY_FEE_DH} DH, free over ${FREE_DELIVERY_OVER_DH} DH. Cash to the courier, or by card online.`, more: "On the same shelf", read: "In the magazine" },
 };
 
 export default function ProductView({ b, l }: { b: ShelfItem; l: Locale }) {

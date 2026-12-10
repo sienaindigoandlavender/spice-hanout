@@ -6,6 +6,7 @@ import "./globals.css";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import Letters from "@/components/Letters";
+import Promises from "@/components/Promises";
 import PhotoGuard from "@/components/PhotoGuard";
 import { BasketProvider } from "@/components/Basket";
 
@@ -26,6 +27,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
           <PhotoGuard />
           <Header />
           <main>{children}</main>
+          <Promises />
           <Letters />
           <Footer />
         </BasketProvider>

@@ -17,7 +17,7 @@ export default function Letters() {
     if (r?.ok && j.ok) setState("done"); else { setState("error"); setMsg(j.error || (fr ? "Ça n'a pas marché. Réessayez dans un instant." : "That didn't work. Try again in a moment.")); }
   }
   return (
-    <section className="bg-[#D9A21B] text-ink">
+    <section className="border-t border-ink/90 bg-paper text-ink">
       <div className="mx-auto grid max-w-[1400px] gap-8 px-4 py-16 md:grid-cols-12 md:items-end md:px-10 md:py-20">
         <div className="md:col-span-6">
           <p className="font-mono text-[12px] uppercase tracking-[0.16em]">{fr ? "La lettre de l'épicerie" : "Letters from the grocery"}</p>
