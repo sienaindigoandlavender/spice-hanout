@@ -43,9 +43,25 @@ export interface Entry {
   ingredients?: string[];
   steps?: string[];
   html: string;
+  image?: string;
 }
 
 const ROOT = path.join(process.cwd(), "content", "magazine");
+
+// Pictures (10 Dec 2026): drop public/magazine/<kind>/<slug>.webp and it appears on the page and the card.
+// Spice pages borrow the single-spice shots from public/single/ until they get their own.
+const SPICE_SHOT: Record<string, string> = {
+  "black-pepper": "black-pepper", cardamom: "cardamom", chilli: "chilli-flakes", cinnamon: "cinnamon-sticks", clove: "cloves",
+  "coriander-seed": "coriander-seeds", cumin: "cumin-seeds", ginger: "ground-ginger", "nutmeg-and-mace": "nutmeg", oregano: "oregano",
+  paprika: "sweet-paprika", turmeric: "turmeric", "wild-thyme": "thyme",
+};
+function imageFor(kind: Kind, slug: string): string | undefined {
+  const pub = path.join(process.cwd(), "public");
+  if (fs.existsSync(path.join(pub, "magazine", kind, `${slug}.webp`))) return `/magazine/${kind}/${slug}.webp`;
+  const s = kind === "spices" ? SPICE_SHOT[slug] : undefined;
+  if (s && fs.existsSync(path.join(pub, "single", `${s}.webp`))) return `/single/${s}.webp`;
+  return undefined;
+}
 
 function raw(): { kind: Kind; slug: string; data: Record<string, any>; body: string }[] {
   const out: { kind: Kind; slug: string; data: Record<string, any>; body: string }[] = [];
@@ -99,6 +115,7 @@ export function allEntries(): Entry[] {
       time: data.time,
       ingredients: data.ingredients,
       steps: (data.steps as string[] | undefined)?.map((s) => resolveLinks(s, all)),
+      image: imageFor(kind, slug),
       html: String(remark().use(remarkGfm).use(remarkHtml).processSync(resolveLinks(body, all))),
     }))
     .sort((a, b) => (a.date < b.date ? 1 : -1));

@@ -52,17 +52,25 @@ export default async function EntryPage({ params }: { params: Promise<{ kind: st
     <article>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(ld) }} />
       <header style={{ background: e.tint, color: inkFor(e.tint) }}>
-        <div className="mx-auto max-w-[1400px] px-4 pt-14 pb-16 md:px-10 md:pt-24 md:pb-24">
+        <div className={`mx-auto max-w-[1400px] px-4 pt-14 pb-16 md:px-10 md:pt-24 md:pb-24 ${e.image ? "grid items-center gap-10 md:grid-cols-12" : ""}`}>
+          <div className={e.image ? "md:col-span-7" : ""}>
           <p className="font-mono text-[13px] uppercase tracking-[0.14em]">
             <Link href="/magazine" className="hover:underline underline-offset-4">Magazine</Link> · <Link href={`/magazine/${e.kind}`} className="hover:underline underline-offset-4">{KIND_ONE[e.kind]}</Link>
             {hour && <> · {hour.title}</>}
           </p>
           {e.arabic && <p className="mt-8 text-[30px] leading-none" dir="rtl" lang="ar">{e.arabic}</p>}
-          <h1 className="mt-5 max-w-5xl font-display text-[48px] leading-[0.98] md:text-[96px]">{e.title}</h1>
+          <h1 className="mt-5 max-w-5xl font-display text-[48px] leading-[0.98] md:text-[96px] lg:text-[72px]">{e.title}</h1>
           <p className="mt-8 max-w-2xl text-[19px] leading-snug md:text-[22px]">{e.dek}</p>
           <p className="mt-8 font-mono text-[13px]">
             {e.darija && <>{e.darija} · </>}{fmtDate(e.date)}
           </p>
+          </div>
+          {e.image && (
+            <div className="md:col-span-5">
+              {/* eslint-disable-next-line @next/next/no-img-element */}
+              <img src={e.image} alt={e.title} className="aspect-square w-full object-cover" />
+            </div>
+          )}
         </div>
       </header>
 
