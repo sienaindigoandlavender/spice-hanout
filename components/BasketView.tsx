@@ -78,7 +78,7 @@ export default function BasketView({ l }: { l: Locale }) {
     <section className="mx-auto max-w-[900px] px-4 py-16 md:px-10 md:py-24">
       <h1 className="font-display text-[52px] leading-none md:text-[72px]"><em>{l === "fr" ? "Merci" : "Thank you"}</em></h1>
       <p className="mt-8 text-[20px] leading-[1.6]">{t.thanks(done)}</p>
-      <Link href={home} className="mt-10 inline-block bg-ink px-8 py-4 text-[16px] text-bone hover:bg-clay">{t.again}</Link>
+      <Link href={home} className="mt-10 inline-block bg-navy px-8 py-4 text-[16px] text-bone hover:bg-clay">{t.again}</Link>
     </section>
   );
 
@@ -148,7 +148,7 @@ export default function BasketView({ l }: { l: Locale }) {
                     <PayPalPay form={payload} onDone={(n) => { clear(); setDone(n); }} onError={setMsg} />
                   </>
                 ) : (
-                  <button type="submit" disabled={busy} className="bg-ink px-8 py-4 text-[16px] text-bone transition-colors hover:bg-clay disabled:bg-paper disabled:text-ink">{busy ? t.busy : `${t.send} · ${subtotal + delivery} DH`}</button>
+                  <button type="submit" disabled={busy} className="bg-navy px-8 py-4 text-[16px] text-bone transition-colors hover:bg-clay disabled:bg-paper disabled:text-ink">{busy ? t.busy : `${t.send} · ${subtotal + delivery} DH`}</button>
                 )}
                 {msg && <p className="mt-4 text-[15px]">{msg}</p>}
               </div>

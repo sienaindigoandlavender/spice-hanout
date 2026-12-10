@@ -16,7 +16,7 @@ export default function Header() {
     : [["Spices of the world", "/#shelf"], ["The magazine", "/magazine"], ["Delivery", "/shipping"], ["Contact", "/contact"]];
   return (
     <header className="sticky top-0 z-40 bg-bone">
-      <div className="bg-ink text-bone">
+      <div className="bg-navy text-bone">
         <p className="mx-auto max-w-[1400px] px-4 py-2 text-center font-mono text-[11px] uppercase tracking-[0.18em] md:px-10">
           {fr
             ? `Livraison à Marrakech · offerte dès ${FREE_DELIVERY_OVER_DH} DH · espèces ou carte`
@@ -26,7 +26,7 @@ export default function Header() {
       <div className="mx-auto grid max-w-[1400px] grid-cols-[1fr_auto_1fr] items-center gap-2 px-4 pt-5 pb-3 md:px-10">
         <span className="hidden font-mono text-[11px] uppercase tracking-[0.18em] md:block">Marrakech</span>
         <Link href={home} className="col-start-2 text-center">
-          <span className="block font-display text-[19px] uppercase leading-none tracking-[0.14em] sm:text-[26px] sm:tracking-[0.22em] md:text-[34px]">Spice Hanout</span>
+          <span className="block font-display text-navy text-[19px] uppercase leading-none tracking-[0.14em] sm:text-[26px] sm:tracking-[0.22em] md:text-[34px]">Spice Hanout</span>
           <span className="mt-1.5 block font-display text-[13px] italic md:text-[14px]">{fr ? "Épicerie fine" : "Fine grocery"}</span>
         </Link>
         <div className="flex items-center justify-end gap-5 text-[14px]">

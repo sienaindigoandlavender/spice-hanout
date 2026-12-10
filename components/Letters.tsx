@@ -32,7 +32,7 @@ export default function Letters() {
                 <span className="font-mono text-[12px] uppercase tracking-[0.16em]">{fr ? "Votre e-mail" : "Your email"}</span>
                 <input name="email" type="email" required autoComplete="email" className="w-full border-0 border-b border-ink bg-transparent px-0 py-3 text-[19px] focus:outline-none" />
               </label>
-              <button disabled={state === "sending"} className="bg-ink px-7 py-3.5 text-[15px] text-bone hover:bg-clay">{state === "sending" ? (fr ? "Un instant" : "One moment") : fr ? "M'inscrire" : "Sign up"}</button>
+              <button disabled={state === "sending"} className="bg-navy px-7 py-3.5 text-[15px] text-bone hover:bg-clay">{state === "sending" ? (fr ? "Un instant" : "One moment") : fr ? "M'inscrire" : "Sign up"}</button>
             </form>
           )}
           {state === "error" && <p role="alert" className="mt-3 text-[15px]">{msg}</p>}

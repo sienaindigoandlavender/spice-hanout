@@ -42,7 +42,7 @@ export function AddButton({ handle, price, fr = true, small = false }: { handle:
   return (
     <button
       onClick={(e) => { e.preventDefault(); add(handle); setDone(true); setTimeout(() => setDone(false), 1600); }}
-      className={small ? `w-full border border-ink font-mono text-[11px] uppercase tracking-[0.18em] transition-colors hover:bg-ink hover:text-bone ${done ? "bg-ink text-bone" : ""} px-4 py-3` : `bg-ink text-bone hover:bg-clay transition-colors ${pad}`}
+      className={small ? `w-full border border-ink font-mono text-[11px] uppercase tracking-[0.18em] transition-colors hover:bg-navy hover:text-bone ${done ? "bg-navy text-bone" : ""} px-4 py-3` : `bg-navy text-bone hover:bg-clay transition-colors ${pad}`}
     >
       {done ? (fr ? "Dans le panier" : "In the basket") : small ? (fr ? "Ajouter au panier" : "Add to basket") : fr ? `Ajouter au panier · ${price} DH` : `Add to basket · ${price} DH`}
     </button>

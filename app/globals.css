@@ -3,11 +3,12 @@
 /* Spice Hanout: bone and ink, and the colour of each blend. Calm, never loud.
    House rules: square corners, no grey text, underline fields, no visible scrollbars. */
 @theme {
-  --color-bone: #FFFDF9; /* the classic turn (10 Dec 2026, Fauchon as the reference): near-white ground */
-  --color-paper: #F4EFE6;
+  --color-bone: #FFFFFF; /* the classic turn (10 Dec 2026, Fauchon as the reference): near-white ground */
+  --color-paper: #F1F3F6;
   --color-gold: #A88B4A;
   --color-ink: #1A1714;
-  --color-clay: #8A4B2A;
+  --color-clay: #0E1A33; /* hovers: the navy, deeper */
+  --color-navy: #1B2A4E; /* Spice Hanout's own colour (10 Dec 2026): bars, buttons, fills; never Zfriti's oat and clay */
   --font-display: "Bodoni Moda Variable", Georgia, serif;
   --font-sans: "DM Sans Variable", system-ui, sans-serif;
   --font-mono: "DM Mono", ui-monospace, monospace;

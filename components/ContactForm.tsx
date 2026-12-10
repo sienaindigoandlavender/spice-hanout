@@ -44,7 +44,7 @@ export default function ContactForm({ initial }: { initial?: string }) {
       <label className="grid gap-1"><span className={label}>Your message</span><textarea name="message" required rows={5} className={`${field} resize-y`} /></label>
       <input name="website" tabIndex={-1} autoComplete="off" aria-hidden className="hidden" />
       <div className="flex flex-wrap items-center gap-6">
-        <button type="submit" disabled={state === "sending"} className="bg-ink px-10 py-4 text-[16px] text-bone transition-colors hover:bg-clay disabled:bg-paper disabled:text-ink">
+        <button type="submit" disabled={state === "sending"} className="bg-navy px-10 py-4 text-[16px] text-bone transition-colors hover:bg-clay disabled:bg-paper disabled:text-ink">
           {state === "sending" ? "Sending" : "Send"}
         </button>
         {state === "error" && <p role="alert" className="text-[16px]">{error}</p>}

@@ -22,7 +22,7 @@ const COLS = {
 export default function Footer() {
   const fr = localeOf(usePathname() || "/") === "fr";
   return (
-    <footer className="bg-ink text-bone">
+    <footer className="bg-navy text-bone">
       <div className="mx-auto max-w-[1400px] px-4 pt-20 pb-10 md:px-10">
         <div className="grid gap-12 md:grid-cols-12">
           <div className="md:col-span-4">

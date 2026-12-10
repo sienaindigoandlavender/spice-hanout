@@ -58,8 +58,8 @@ export default function GroceryHome({ l }: { l: Locale }) {
         <h1 className="mx-auto mt-6 max-w-4xl font-display text-[48px] leading-[1] md:text-[88px] lg:text-[68px]">{t.title}</h1>
         <p className="mx-auto mt-7 max-w-2xl text-[17px] leading-[1.7]">{t.intro}</p>
         <div className="mt-9 flex flex-wrap justify-center gap-4">
-          <a href="#shelf" className="bg-ink px-8 py-3.5 font-mono text-[12px] uppercase tracking-[0.18em] text-bone transition-colors hover:bg-clay">{t.shop}</a>
-          <Link href={l === "fr" ? "/fr/livraison" : "/shipping"} className="border border-ink px-8 py-3.5 font-mono text-[12px] uppercase tracking-[0.18em] transition-colors hover:bg-ink hover:text-bone">{t.delivery}</Link>
+          <a href="#shelf" className="bg-navy px-8 py-3.5 font-mono text-[12px] uppercase tracking-[0.18em] text-bone transition-colors hover:bg-clay">{t.shop}</a>
+          <Link href={l === "fr" ? "/fr/livraison" : "/shipping"} className="border border-ink px-8 py-3.5 font-mono text-[12px] uppercase tracking-[0.18em] transition-colors hover:bg-navy hover:text-bone">{t.delivery}</Link>
         </div>
         <div className="mx-auto mt-14 grid max-w-[1100px] grid-cols-3 gap-3 md:gap-6">
           {hero.map((b) => (
@@ -77,7 +77,7 @@ export default function GroceryHome({ l }: { l: Locale }) {
           <ul className="mx-auto mt-12 flex max-w-[1200px] flex-wrap justify-center gap-4 md:gap-6">
             {AISLES.map((a) => (
               <li key={a.key} className="w-[calc(50%-0.5rem)] border border-ink/90 bg-bone md:w-[calc(25%-1.125rem)]">
-                <a href={a.live ? "#shelf" : undefined} className={`flex min-h-[160px] flex-col items-center justify-center gap-4 p-6 ${a.live ? "transition-colors hover:bg-ink hover:text-bone" : "cursor-default"}`}>
+                <a href={a.live ? "#shelf" : undefined} className={`flex min-h-[160px] flex-col items-center justify-center gap-4 p-6 ${a.live ? "transition-colors hover:bg-navy hover:text-bone" : "cursor-default"}`}>
                   <span className="font-display text-[22px] leading-tight md:text-[26px]">{a[l]}</span>
                   <span className="text-[14px] italic leading-snug">{l === "fr" ? a.frWhat : a.enWhat}</span>
                   <span className={`font-mono text-[11px] uppercase tracking-[0.18em] ${a.live ? "underline underline-offset-4" : ""}`}>{a.live ? t.open : t.soon}</span>
@@ -109,7 +109,7 @@ export default function GroceryHome({ l }: { l: Locale }) {
             <div className="mt-12 grid gap-8 text-left md:grid-cols-4">
               {reads.map((e) => <EntryCard key={`${e.kind}/${e.slug}`} e={e} />)}
             </div>
-            <Link href="/magazine" className="mt-12 inline-block border border-ink px-8 py-3.5 font-mono text-[12px] uppercase tracking-[0.18em] transition-colors hover:bg-ink hover:text-bone">{t.all}</Link>
+            <Link href="/magazine" className="mt-12 inline-block border border-ink px-8 py-3.5 font-mono text-[12px] uppercase tracking-[0.18em] transition-colors hover:bg-navy hover:text-bone">{t.all}</Link>
           </div>
         </section>
       )}
