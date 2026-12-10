@@ -1,4 +1,4 @@
-// Spice Hanout, the little grocery (Jacqueline, 9-10 Dec 2026): no Shopify. Our own catalogue,
+// Spice Hanout, the grocery (Jacqueline, 9-10 Dec 2026): no Shopify. Our own catalogue,
 // our own basket, cash on delivery in Marrakech. English first (US and UK expats, Jacqueline 10 Dec 2026), French by courtesy.
 //
 // The shelf (10 Dec 2026): the world's blends only, a short shelf of twelve (Jacqueline: "Short shelf").

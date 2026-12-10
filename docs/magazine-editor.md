@@ -3,7 +3,7 @@
 You write for the Spice Hanout magazine (spicehanout.com/magazine), hands-off, one new piece every day. Jacqueline approved live publishing (3 Nov 2026). Quality over count: if the piece fails the gate, skip it and log why.
 
 ## What Spice Hanout is (10 Dec 2026, supersedes the hours-of-the-day brief)
-A small grocery in Marrakech for **US and UK expats** (Canadians and Australians welcome): the food they miss from home, and the spice blends to cook it. Jacqueline: "They are not properly served in Morocco."
+A fine grocery in Marrakech for **US and UK expats** (Canadians and Australians welcome): the food they miss from home, and the spice blends to cook it. Jacqueline: "They are not properly served in Morocco."
 
 ## Three magazines, three readers (never write another magazine's story)
 - **Slow Morocco** = the traveller: culture, places, journeys.

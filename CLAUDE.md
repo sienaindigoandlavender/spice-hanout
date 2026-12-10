@@ -18,6 +18,7 @@ Jacqueline's little grocery in Marrakech (since 9-10 Dec 2026; it began on 3 Nov
 - Shopify disconnected (10 Dec 2026): the old env vars were renamed *_UNUSED; Jacqueline cancels the Shopify store in6sgc-sh.myshopify.com herself.
 
 
+- Never "small" or "little" (Jacqueline, 10 Dec 2026: "why do you say a small grocery"): the shop is never played down. Aisles title: "Everything you miss, in one basket."
 - Not Brooklyn artisan (Jacqueline, 10 Dec 2026: "beautiful but I still find Brooklyn artisan"): Jost (Futura-like, Parisian maison signage) for body and spaced-capital labels; the DM Mono typewriter and DM Sans are gone. No craft-fair words ("small batch", "artisan", "handcrafted").
 - Single spices and herbs pictures (10 Dec 2026): all 19 in `public/single/<slug>.webp` (1024 square, Nano Banana 3, prompts in `docs/image-prompts-single-spices.md`). Ready for when that aisle opens with products and prices.
 - Dried fruit, nuts and seeds pictures (10 Dec 2026): 14 in `public/pantry-shots/<slug>.webp` (prompts in `docs/image-prompts-fruit-nuts.md`); every other aisle too (snacks, nut butters, jams, granola, hot sauces, the eight kitchens, pantry, ready to eat; prompts in `docs/image-prompts-other-aisles.md`). Ready for when the aisles open.
