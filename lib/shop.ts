@@ -32,7 +32,7 @@ export const eurFor = (dh: number) => Math.ceil((dh / MAD_PER_EUR) * 100) / 100;
 export const ORDERS_OPEN = process.env.NEXT_PUBLIC_ORDERS_OPEN === "true";
 
 // The aisles of the grocery. Only the spices are open; the rest show as "soon" so the shop reads as an épicerie.
-export const AISLES: { key: string; fr: string; en: string; frWhat: string; enWhat: string; live: boolean }[] = [
+export const AISLES: { key: string; fr: string; en: string; frWhat: string; enWhat: string; live: boolean; world?: true }[] = [
   { key: "epices", fr: "Épices du monde", en: "Spices of the world", frWhat: "Douze mélanges, moulus à la commande", enWhat: "Twelve blends, ground to order", live: true },
   { key: "simples", fr: "Épices et herbes", en: "Single spices and herbs", frWhat: "Cumin en graines ou moulu, curcuma, paprika, origan", enWhat: "Cumin seeds or ground, turmeric, paprika, oregano", live: false },
   { key: "fruits-secs", fr: "Fruits secs", en: "Dried fruit", frWhat: "Dattes, figues, abricots, raisins", enWhat: "Dates, figs, apricots, raisins", live: false },
@@ -41,12 +41,14 @@ export const AISLES: { key: string; fr: string; en: string; frWhat: string; enWh
   { key: "beurres", fr: "Beurres de noix", en: "Nut butters", frWhat: "Cacahuète, noix mélangées, crème de pistache", enWhat: "Peanut butter, mixed nuts, pistachio cream", live: false },
   { key: "granola", fr: "Granola", en: "Granola", frWhat: "Pour le matin, avec du yaourt ou du lait", enWhat: "For breakfast, with yoghurt or milk", live: false },
   { key: "piquant", fr: "Sauces piquantes", en: "Hot sauces", frWhat: "Sriracha, chipotle, habanero, et les autres", enWhat: "Sriracha, chipotle, habanero and friends", live: false },
-  { key: "chine", fr: "Cuisine chinoise", en: "Chinese", frWhat: "Sauce soja, huile pimentée, nouilles", enWhat: "Soy sauce, chilli oil, noodles", live: false },
-  { key: "japon-coree", fr: "Japon et Corée", en: "Japanese and Korean", frWhat: "Miso, gochujang, nori", enWhat: "Miso, gochujang, nori", live: false },
-  { key: "inde", fr: "Cuisine indienne", en: "Indian", frWhat: "Chutneys, pickles, basmati", enWhat: "Chutneys, pickles, basmati", live: false },
-  { key: "mexique", fr: "Cuisine mexicaine", en: "Mexican", frWhat: "Tortillas, salsas, chipotle", enWhat: "Tortillas, salsas, chipotle", live: false },
-  { key: "italie", fr: "Cuisine italienne", en: "Italian", frWhat: "Pâtes, pesto, tomates San Marzano", enWhat: "Pasta, pesto, San Marzano tomatoes", live: false },
-  { key: "france", fr: "Cuisine française", en: "French", frWhat: "Tapenade, moutarde de Dijon, cornichons", enWhat: "Tapenade, Dijon mustard, cornichons", live: false },
+  { key: "usa", fr: "Cuisine américaine", en: "American", frWhat: "Sirop d'érable, pancakes, mac and cheese", enWhat: "Maple syrup, pancake mix, mac and cheese", live: false, world: true },
+  { key: "uk", fr: "Cuisine britannique", en: "British", frWhat: "Haricots à la tomate, sauce brune, crème anglaise", enWhat: "Baked beans, brown sauce, custard", live: false, world: true },
+  { key: "chine", fr: "Cuisine chinoise", en: "Chinese", frWhat: "Sauce soja, huile pimentée, nouilles", enWhat: "Soy sauce, chilli oil, noodles", live: false, world: true },
+  { key: "japon-coree", fr: "Japon et Corée", en: "Japanese and Korean", frWhat: "Miso, gochujang, nori", enWhat: "Miso, gochujang, nori", live: false, world: true },
+  { key: "inde", fr: "Cuisine indienne", en: "Indian", frWhat: "Chutneys, pickles, basmati", enWhat: "Chutneys, pickles, basmati", live: false, world: true },
+  { key: "mexique", fr: "Cuisine mexicaine", en: "Mexican", frWhat: "Tortillas, salsas, chipotle", enWhat: "Tortillas, salsas, chipotle", live: false, world: true },
+  { key: "italie", fr: "Cuisine italienne", en: "Italian", frWhat: "Pâtes, pesto, tomates San Marzano", enWhat: "Pasta, pesto, San Marzano tomatoes", live: false, world: true },
+  { key: "france", fr: "Cuisine française", en: "French", frWhat: "Tapenade, moutarde de Dijon, cornichons", enWhat: "Tapenade, Dijon mustard, cornichons", live: false, world: true },
   { key: "epicerie", fr: "L'épicerie", en: "The pantry", frWhat: "Ce qui manque loin de chez soi", enWhat: "What you miss from home", live: false },
   { key: "plats", fr: "Plats à emporter", en: "Ready to eat", frWhat: "Cuisinés ici, à réchauffer chez vous", enWhat: "Cooked here, warmed at home", live: false },
 ];
