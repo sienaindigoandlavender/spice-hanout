@@ -40,6 +40,8 @@ export const AISLES: { key: string; fr: string; en: string; frWhat: string; enWh
   { key: "snacks", fr: "À grignoter", en: "Snacks", frWhat: "Amandes barbecue, amandes au romarin, et d'autres à venir", enWhat: "Barbecue almonds, rosemary almonds, and more to come", live: false },
   { key: "beurres", fr: "Beurres de noix", en: "Nut butters", frWhat: "Cacahuète, noix mélangées, crème de pistache", enWhat: "Peanut butter, mixed nuts, pistachio cream", live: false },
   { key: "granola", fr: "Granola", en: "Granola", frWhat: "Pour le matin, avec du yaourt ou du lait", enWhat: "For breakfast, with yoghurt or milk", live: false },
+  { key: "piquant", fr: "Sauces piquantes", en: "Hot sauces", frWhat: "Sriracha, chipotle, habanero, et les autres", enWhat: "Sriracha, chipotle, habanero and friends", live: false },
+  { key: "asie", fr: "Épicerie d'Asie", en: "The Asian shelf", frWhat: "Sauce soja, huile pimentée, nouilles", enWhat: "Soy sauce, chilli oil, noodles", live: false },
   { key: "epicerie", fr: "L'épicerie", en: "The pantry", frWhat: "Ce qui manque loin de chez soi", enWhat: "What you miss from home", live: false },
   { key: "plats", fr: "Plats à emporter", en: "Ready to eat", frWhat: "Cuisinés ici, à réchauffer chez vous", enWhat: "Cooked here, warmed at home", live: false },
 ];
