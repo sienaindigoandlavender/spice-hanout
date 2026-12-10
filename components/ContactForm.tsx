@@ -7,7 +7,8 @@ const field = "w-full border-0 border-b border-ink bg-transparent px-0 py-3 text
 const label = "font-mono text-[12px] uppercase tracking-[0.16em]";
 
 export default function ContactForm({ initial }: { initial?: string }) {
-  const [topic, setTopic] = useState(initial && TOPICS.includes(initial) ? initial : TOPICS[0]);
+  // No topic picker (Jacqueline, 10 Dec 2026); a ?topic= link (wholesale, gifts) still labels the email.
+  const topic = initial && TOPICS.includes(initial) ? initial : "Something else";
   const [state, setState] = useState<"idle" | "sending" | "done" | "error">("idle");
   const [error, setError] = useState("");
 
@@ -36,24 +37,10 @@ export default function ContactForm({ initial }: { initial?: string }) {
 
   return (
     <form onSubmit={submit} className="grid gap-10">
-      <fieldset>
-        <legend className={label}>What is it about?</legend>
-        <div className="mt-4 flex flex-wrap gap-x-6 gap-y-3">
-          {TOPICS.map((t) => (
-            <button key={t} type="button" aria-pressed={topic === t} onClick={() => setTopic(t)}
-              className={`border-b pb-1 text-[18px] transition-colors ${topic === t ? "border-ink italic" : "border-transparent hover:border-ink"}`}>
-              {t}
-            </button>
-          ))}
-        </div>
-      </fieldset>
       <div className="grid gap-10 sm:grid-cols-2">
         <label className="grid gap-1"><span className={label}>Your name</span><input name="name" required autoComplete="name" className={field} /></label>
         <label className="grid gap-1"><span className={label}>Email</span><input name="email" type="email" required autoComplete="email" className={field} /></label>
       </div>
-      {topic === "An order" && (
-        <label className="grid gap-1"><span className={label}>Order number (if you have it)</span><input name="order" className={field} /></label>
-      )}
       <label className="grid gap-1"><span className={label}>Your message</span><textarea name="message" required rows={5} className={`${field} resize-y`} /></label>
       <input name="website" tabIndex={-1} autoComplete="off" aria-hidden className="hidden" />
       <div className="flex flex-wrap items-center gap-6">
