@@ -41,7 +41,11 @@ export const AISLES: { key: string; fr: string; en: string; frWhat: string; enWh
   { key: "beurres", fr: "Beurres de noix", en: "Nut butters", frWhat: "Cacahuète, noix mélangées, crème de pistache", enWhat: "Peanut butter, mixed nuts, pistachio cream", live: false },
   { key: "granola", fr: "Granola", en: "Granola", frWhat: "Pour le matin, avec du yaourt ou du lait", enWhat: "For breakfast, with yoghurt or milk", live: false },
   { key: "piquant", fr: "Sauces piquantes", en: "Hot sauces", frWhat: "Sriracha, chipotle, habanero, et les autres", enWhat: "Sriracha, chipotle, habanero and friends", live: false },
-  { key: "asie", fr: "Épicerie d'Asie", en: "The Asian shelf", frWhat: "Sauce soja, huile pimentée, nouilles", enWhat: "Soy sauce, chilli oil, noodles", live: false },
+  { key: "chine", fr: "Cuisine chinoise", en: "Chinese", frWhat: "Sauce soja, huile pimentée, nouilles", enWhat: "Soy sauce, chilli oil, noodles", live: false },
+  { key: "japon-coree", fr: "Japon et Corée", en: "Japanese and Korean", frWhat: "Miso, gochujang, nori", enWhat: "Miso, gochujang, nori", live: false },
+  { key: "inde", fr: "Cuisine indienne", en: "Indian", frWhat: "Chutneys, pickles, basmati", enWhat: "Chutneys, pickles, basmati", live: false },
+  { key: "mexique", fr: "Cuisine mexicaine", en: "Mexican", frWhat: "Tortillas, salsas, chipotle", enWhat: "Tortillas, salsas, chipotle", live: false },
+  { key: "france", fr: "Cuisine française", en: "French", frWhat: "Tapenade, moutarde de Dijon, cornichons", enWhat: "Tapenade, Dijon mustard, cornichons", live: false },
   { key: "epicerie", fr: "L'épicerie", en: "The pantry", frWhat: "Ce qui manque loin de chez soi", enWhat: "What you miss from home", live: false },
   { key: "plats", fr: "Plats à emporter", en: "Ready to eat", frWhat: "Cuisinés ici, à réchauffer chez vous", enWhat: "Cooked here, warmed at home", live: false },
 ];
