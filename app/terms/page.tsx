@@ -13,13 +13,13 @@ export default function Terms() {
         <p>{seller}. Contact: {COMPANY.email}.</p>
       </Section>
       <Section title="Prices">
-        <p>Prices are in Moroccan dirhams, all taxes included (TTC). Delivery is shown at checkout before you confirm. The price is the one shown when you place your order.</p>
+        <p>Prices are in Moroccan dirhams, all taxes included (TTC). Delivery is shown in the basket before you confirm, and you pay in cash to the courier. The price is the one shown when you place your order.</p>
       </Section>
       <Section title="Orders">
         <p>Your order is confirmed by email. If a blend runs out after you order, we tell you straight away and refund that part, or offer another blend if you prefer.</p>
       </Section>
       <Section title="Delivery">
-        <p>Across Morocco, as set out on the <Link href="/shipping">shipping page</Link>. The risk passes to you when the parcel is handed over.</p>
+        <p>In Marrakech, as set out on the <Link href="/shipping">delivery page</Link>. The risk passes to you when the parcel is handed over.</p>
       </Section>
       <Section title="Returns">
         <p>Food cannot be returned for a change of mind. If we made a mistake we replace or refund, as set out on the <Link href="/returns">returns page</Link>. This does not limit your rights under law 31-08 on consumer protection.</p>

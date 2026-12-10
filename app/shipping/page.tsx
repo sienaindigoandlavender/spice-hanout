@@ -1,30 +1,25 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { Page, Section } from "@/components/Prose";
+import { DELIVERY_FEE_DH, FREE_DELIVERY_OVER_DH } from "@/lib/shop";
 
-export const metadata: Metadata = { title: "Shipping and taxes", description: "Spice Hanout delivers across Morocco. Prices in dirhams, all taxes included; delivery shown at checkout before you pay." };
+export const metadata: Metadata = {
+  title: "Delivery and payment",
+  description: `Spice Hanout delivers in Marrakech: ${DELIVERY_FEE_DH} DH, free over ${FREE_DELIVERY_OVER_DH} DH. Cash on delivery, prices in dirhams with all taxes included.`,
+  alternates: { canonical: "/shipping", languages: { fr: "/livraison", en: "/shipping" } },
+};
 
 export default function Shipping() {
   return (
-    <Page kicker="Help" title={<>Shipping <em>and taxes</em></>} updated="3 November 2026" intro="We pack every order by hand in Marrakech. The price you see is the price you pay, taxes included.">
-      <Section title="Where we deliver">
-        <p>Anywhere in Morocco, for now. Abroad comes later, once every tin can travel with its paperwork in order.</p>
-      </Section>
-      <Section title="What it costs">
-        <p>Delivery is shown at checkout, before you confirm, so there are no surprises at the door.</p>
-      </Section>
-      <Section title="How long it takes">
-        <p>We hand your order to the courier within two working days. Big cities usually see it one to three working days later; further corners take a little longer. The courier calls before coming.</p>
-      </Section>
-      <Section title="Paying">
-        <p>You pay at Shopify&apos;s secure checkout with the methods it shows you, or in cash to the courier where cash on delivery is offered. We never see or keep your card details.</p>
-      </Section>
-      <Section title="Taxes">
-        <p>Every price on this site is in Moroccan dirhams and includes all the taxes that apply (TTC). Nothing is added later. Your confirmation email shows the full amount, delivery included.</p>
-      </Section>
-      <Section title="When it arrives">
-        <p>Open the parcel in front of the courier. If it is crushed or clearly not what you ordered, you can refuse it and tell us; we send it again. Something wrong after that? See <Link href="/returns">returns</Link>.</p>
-      </Section>
-    </Page>
+    <div lang="en">
+      <Page kicker="Help" title={<>Delivery <em>and payment</em></>} updated="10 December 2026" intro="Every order is packed by hand in Marrakech. The price you see is the price you pay, taxes included.">
+        <Section title="Where we deliver"><p>Marrakech, for now. Other cities come later.</p></Section>
+        <Section title="What it costs"><p>{DELIVERY_FEE_DH} DH an order. Delivery is free once your basket is over {FREE_DELIVERY_OVER_DH} DH.</p></Section>
+        <Section title="Paying"><p>In cash, to the courier, when it arrives. No account to create, no card.</p></Section>
+        <Section title="On the day"><p>The courier calls before coming. Open the parcel in front of them: if it is damaged or not your order, refuse it and tell us; we send it again.</p></Section>
+        <Section title="Taxes"><p>Every price is in Moroccan dirhams and includes all taxes (TTC). Nothing is added later.</p></Section>
+        <Section title="Something wrong?"><p>No returns for a change of mind. Our mistake? Send us a photo within 48 hours and we replace or refund. See <Link href="/returns">returns</Link>.</p></Section>
+      </Page>
+    </div>
   );
 }

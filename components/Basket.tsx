@@ -1,7 +1,7 @@
 "use client";
 import { createContext, useContext, useEffect, useState } from "react";
 
-// The basket lives in this browser (localStorage). Checkout happens on Shopify.
+// The basket lives in this browser (localStorage). The order is placed on our own site, cash on delivery.
 type Line = { handle: string; qty: number };
 const KEY = "sh-basket-v1";
 const Ctx = createContext<{ lines: Line[]; add: (h: string) => void; set: (h: string, q: number) => void; clear: () => void }>({
@@ -21,29 +21,30 @@ export function BasketProvider({ children }: { children: React.ReactNode }) {
     const f = lines.find((l) => l.handle === h);
     save(f ? lines.map((l) => (l.handle === h ? { ...l, qty: l.qty + 1 } : l)) : [...lines, { handle: h, qty: 1 }]);
   };
-  const set = (h: string, q: number) => save(q <= 0 ? lines.filter((l) => l.handle !== h) : lines.map((l) => (l.handle === h ? { ...l, qty: q } : l)));
+  const set = (h: string, q: number) => save(q <= 0 ? lines.filter((l) => l.handle !== h) : lines.map((l) => (l.handle === h ? { ...l, qty: Math.min(24, q) } : l)));
   return <Ctx.Provider value={{ lines, add, set, clear: () => save([]) }}>{children}</Ctx.Provider>;
 }
 
 export const useBasket = () => useContext(Ctx);
 
-export function BasketCount() {
+export function BasketCount({ fr = true }: { fr?: boolean }) {
   const { lines } = useBasket();
   const n = lines.reduce((s, l) => s + l.qty, 0);
-  return <>{n > 0 ? `Basket (${n})` : "Basket"}</>;
+  const word = fr ? "Panier" : "Basket";
+  return <>{n > 0 ? `${word} (${n})` : word}</>;
 }
 
-export function AddButton({ handle, available, price }: { handle: string; available: boolean; price?: string }) {
+export function AddButton({ handle, price, fr = true, small = false }: { handle: string; price?: number; fr?: boolean; small?: boolean }) {
   const { add } = useBasket();
   const [done, setDone] = useState(false);
-  if (!price) return <span className="inline-block border border-ink px-7 py-3.5 text-[15px]">Soon</span>;
-  if (!available) return <span className="inline-block border border-ink px-7 py-3.5 text-[15px]">Back soon</span>;
+  const pad = small ? "px-4 py-2.5 text-[14px]" : "px-7 py-3.5 text-[15px]";
+  if (!price) return <span className={`inline-block border border-ink ${pad}`}>{fr ? "Bientôt" : "Soon"}</span>;
   return (
     <button
-      onClick={() => { add(handle); setDone(true); setTimeout(() => setDone(false), 1600); }}
-      className="bg-ink px-7 py-3.5 text-[15px] text-bone hover:bg-clay transition-colors"
+      onClick={(e) => { e.preventDefault(); add(handle); setDone(true); setTimeout(() => setDone(false), 1600); }}
+      className={`bg-ink text-bone hover:bg-clay transition-colors ${pad}`}
     >
-      {done ? "In the basket" : `Add to basket · ${price}`}
+      {done ? (fr ? "Dans le panier" : "In the basket") : small ? (fr ? `Ajouter · ${price} DH` : `Add · ${price} DH`) : fr ? `Ajouter au panier · ${price} DH` : `Add to basket · ${price} DH`}
     </button>
   );
 }

@@ -10,7 +10,7 @@ const QA: [string, React.ReactNode][] = [
   ["How much should I use?", <>Start with a teaspoon for a dish for four, taste, then add. Every blend&apos;s page has a few ways to use it.</>],
   ["Is it spicy?", <>Most of our blends are warm, not hot. The hot ones (Dry Harissa, Mitmita, Jerk and friends) say so on their page.</>],
   ["Do you add salt, sugar or anything else?", <>Only when the recipe needs it, and then it is listed on the tin.</>],
-  ["Do you ship abroad?", <>Not yet. Morocco first. See <Link href="/shipping">shipping</Link>.</>],
+  ["Do you ship abroad?", <>Not yet. Marrakech first, other cities later. See <Link href="/shipping">delivery</Link>.</>],
   ["Wholesale, restaurants, gifts?", <>Yes, gladly. <Link href="/contact">Write to us</Link> with what you have in mind.</>],
 ];
 

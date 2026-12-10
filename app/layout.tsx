@@ -13,14 +13,14 @@ const SITE = process.env.NEXT_PUBLIC_SITE_URL || "https://www.spicehanout.com";
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE),
-  title: { default: "Spice Hanout · spice blends for the hours of a day", template: "%s · Spice Hanout" },
-  description: "Small-batch spice blends ground in Marrakech, for the morning, the long lunch and the evening.",
-  openGraph: { type: "website", siteName: "Spice Hanout" },
+  title: { default: "Spice Hanout · l'épicerie de Marrakech", template: "%s · Spice Hanout" },
+  description: "Épices du monde moulues à Marrakech, livrées chez vous. Paiement à la livraison.",
+  openGraph: { type: "website", siteName: "Spice Hanout", locale: "fr_MA" },
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="en">
+    <html lang="fr">
       <body className="text-[16px] leading-relaxed">
         <BasketProvider>
           <PhotoGuard />

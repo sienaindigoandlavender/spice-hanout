@@ -2,9 +2,9 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { KIND_ONE, KIND_MANY, allEntries, entry, relatedOf, inlineHtml, fmtDate, inkFor } from "@/lib/magazine";
-import { MOMENTS, itemBy } from "@/lib/blends";
-import { offers } from "@/lib/shopify";
-import Label from "@/components/Label";
+import { MOMENTS } from "@/lib/blends";
+import { shelfItem } from "@/lib/shop";
+import { smallShot } from "@/components/WorldCard";
 import EntryCard from "@/components/EntryCard";
 import { AddButton } from "@/components/Basket";
 
@@ -24,8 +24,7 @@ export default async function EntryPage({ params }: { params: Promise<{ kind: st
   const { kind, slug } = await params;
   const e = entry(kind, slug);
   if (!e) notFound();
-  const blends = e.blends.map(itemBy).filter((b): b is NonNullable<typeof b> => !!b);
-  const o = await offers(blends.map((b) => b.handle));
+  const blends = e.blends.map(shelfItem).filter((b): b is NonNullable<typeof b> => !!b);
   const related = relatedOf(e).slice(0, 4);
   const hour = e.hour ? MOMENTS.find((m) => m.key === e.hour) : undefined;
   const url = `${SITE}/magazine/${e.kind}/${e.slug}`;
@@ -100,9 +99,9 @@ export default async function EntryPage({ params }: { params: Promise<{ kind: st
               <div className="mt-5 space-y-10">
                 {blends.map((b) => (
                   <div key={b.handle}>
-                    <Link href={`/blends/${b.handle}`} className="block"><Label b={b} /></Link>
+                    <Link href={`/en/spices/${b.handle}`} className="block" style={{ background: b.colour }}>{b.image && <img src={smallShot(b.image)} alt={b.name} loading="lazy" draggable={false} className="block h-auto w-full" />}</Link>
                     <p className="mt-4 text-[15px]">{b.line.split(".")[0]}.</p>
-                    <div className="mt-4"><AddButton handle={b.handle} available={!!o[b.handle]?.available} price={o[b.handle]?.price} /></div>
+                    <div className="mt-4"><AddButton handle={b.handle} price={b.price} fr={false} /></div>
                   </div>
                 ))}
               </div>

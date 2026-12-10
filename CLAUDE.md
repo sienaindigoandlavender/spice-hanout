@@ -1,6 +1,18 @@
 # Spice Hanout (spicehanout.com) — notes for Claude
 
-Jacqueline's spice house (3 Nov 2026): spice blends only, not a many-SKU grocery. Next.js front, headless Shopify behind it (its own new store, not Zfriti's or Tilwen's).
+Jacqueline's little grocery in Marrakech (since 9-10 Dec 2026; it began on 3 Nov 2026 as a spice house on headless Shopify). Next.js on Vercel, no Shopify: our own catalogue, basket and cash-on-delivery order, orders in Supabase. French first, English second.
+
+## The grocery (10 Dec 2026) — READ FIRST, it overrides the older sections below where they disagree
+- Grocery first (Jacqueline: "Grocery first"): the home (`components/GroceryHome.tsx`) leads with the aisles (`AISLES` in `lib/shop.ts`: Épices du monde open; Dattes et fruits secs, L'épicerie, Plats à emporter shown "Bientôt"), then the shelf, how it works, the magazine. The hours of the day (Morning/Midday/Evening, HourHero, the tins) are no longer the home; their code stays.
+- The shelf: world blends only, twelve (`SHELF_SLUGS` in `lib/shop.ts`: zaatar, dukkah, shawarma, garam-masala, tandoori, five-spice, taco, ranch, montreal-steak, montreal-bagel, chai, pumpkin-pie), Claude's pick on her "Short shelf" answer. The ten house blends, the box and the other 80 world blends are off the shelf (code kept). Adding one: its slug in `SHELF_SLUGS` + its French words in `FR` and `INSIDE_FR`.
+- Prices: the Zfriti tiers in `lib/world-notes.ts` (ground 50 g 75 DH, whole 35 g 70 DH, dear 50 g 95 DH, saffron-led 40 g 120 DH), read on the server; the browser never sets a price.
+- Addresses: French `/`, `/epices/<slug>`, `/panier`, `/livraison`; English `/en`, `/en/spices/<slug>`, `/basket`, `/shipping`. Reciprocal hreflang in each page's metadata; `lib/locale.ts` (`localeOf`, `twinOf`) drives the header/footer language and the FR/EN switch. Old `/blends/<slug>` and `/world` redirect. html lang is fr; English pages wrap in `lang="en"`. Magazine, about, FAQ, terms, privacy, returns, contact are still English only.
+- Cards (`ShelfCard.tsx`): the picture whole (object-contain) in a 4:3 field of the spice's colour, so rows line up and nothing is cropped.
+- Delivery (same as Zfriti, Jacqueline 10 Dec 2026): Marrakech only, 30 DH, free strictly over 500 DH, cash to the courier (`DELIVERY_*` in lib/shop.ts).
+- Orders: basket form (`BasketView.tsx`) → `/api/order` → Supabase `shop_orders` (`supabase/migrations/001_shop_orders.sql`, Riad di Siena project, run once by Jacqueline) + email to `CONTACT_TO` (hello@zfriti.com for now) from `CONTACT_FROM` (bookings@riaddisiena.com via Resend), confirmation to the customer in their language. Numbers SH-YYMMDD-1234. If the table is missing the email still carries the order.
+- The switch: `NEXT_PUBLIC_ORDERS_OPEN=true` in Vercel (then redeploy) opens the order form; until then the basket says the shop opens very soon.
+- Newsletter: email to CONTACT_TO (no Shopify).
+
 
 ## The idea
 - Spices for the hours of a day: **Morning, Midday, Evening**. The same rhythm as Jacqueline's work on circadian architecture (houses for rest that follow natural rhythms): Spice Hanout is the edible side of that vision.
