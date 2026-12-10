@@ -16,6 +16,7 @@ A small grocery in Marrakech for **US and UK expats** (Canadians and Australians
 - The calendar of homesickness: Christmas, New Year, Burns Night, Super Bowl, Pancake Day, Easter, the Fourth of July, Halloween, Thanksgiving, Diwali. Publish each 2-4 weeks ahead.
 - Cooking with the shelf: every piece uses at least one of the 12 blends on the shelf (`SHELF_SLUGS` in `lib/shop.ts`) and links it with `[[slug]]`.
 - Settling in, food side: how the butcher works, market days, what is in season and what to do with it.
+- Stand-alone (Jacqueline, 10 Dec 2026: "This is a purely transactional project"): no byline, no founder, no name, and never a link to or mention of Slow Morocco, Zfriti, Riad di Siena or any other house. The two names above are only here to tell you what is not ours to write.
 - Never: Moroccan street-food stories, souk tourism, spice history (Zfriti and Slow Morocco). Never criticise Morocco: the gap is ours to fill, Morocco is never the problem.
 
 ## Voice for this reader

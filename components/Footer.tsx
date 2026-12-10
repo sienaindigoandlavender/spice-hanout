@@ -44,7 +44,6 @@ export default function Footer() {
           <p>© {new Date().getFullYear()} {COMPANY.legalName || COMPANY.brand} · {COMPANY.city}</p>
           <p>{fr ? "Prix en dirhams, toutes taxes comprises." : "Prices in dirhams, all taxes included."}</p>
           <p>{fr ? "Des aliments, pas des médicaments. Rien sur ce site n'est un conseil médical." : "Food, not medicine. Nothing on this site is medical advice."}</p>
-          <p><Link href="/about" className="hover:italic">{fr ? "Fondé par Jacqueline P. Ng" : "Founded by Jacqueline P. Ng"}</Link></p>
         </div>
       </div>
     </footer>
