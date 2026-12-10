@@ -39,6 +39,7 @@ export const AISLES: { key: string; fr: string; en: string; frWhat: string; enWh
   { key: "noix", fr: "Noix et graines", en: "Nuts and seeds", frWhat: "Pistaches, amandes, cacahuètes, sésame, graines de courge", enWhat: "Pistachios, almonds, peanuts, sesame, pumpkin seeds", live: false },
   { key: "snacks", fr: "À grignoter", en: "Snacks", frWhat: "Amandes barbecue, amandes au romarin, et d'autres à venir", enWhat: "Barbecue almonds, rosemary almonds, and more to come", live: false },
   { key: "beurres", fr: "Beurres de noix", en: "Nut butters", frWhat: "Cacahuète, noix mélangées, crème de pistache", enWhat: "Peanut butter, mixed nuts, pistachio cream", live: false },
+  { key: "confitures", fr: "Confitures", en: "Jams", frWhat: "Figue, abricot, orange amère", enWhat: "Fig, apricot, bitter orange", live: false },
   { key: "granola", fr: "Granola", en: "Granola", frWhat: "Pour le matin, avec du yaourt ou du lait", enWhat: "For breakfast, with yoghurt or milk", live: false },
   { key: "piquant", fr: "Sauces piquantes", en: "Hot sauces", frWhat: "Sriracha, chipotle, habanero, et les autres", enWhat: "Sriracha, chipotle, habanero and friends", live: false },
   { key: "usa", fr: "Cuisine américaine", en: "American", frWhat: "Sirop d'érable, pancakes, mac and cheese", enWhat: "Maple syrup, pancake mix, mac and cheese", live: false, world: true },
