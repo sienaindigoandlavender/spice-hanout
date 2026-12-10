@@ -74,7 +74,7 @@ export default function GroceryHome({ l }: { l: Locale }) {
             return (
               <li key={a.key} className="border-r border-b border-ink">
                 {a.live ? (
-                  <a href="#rayon-epices" className="flex h-full min-h-[150px] flex-col justify-between bg-ink p-5 text-bone transition-colors hover:bg-clay md:p-7">{inner}</a>
+                  <a href="#shelf" className="flex h-full min-h-[150px] flex-col justify-between bg-ink p-5 text-bone transition-colors hover:bg-clay md:p-7">{inner}</a>
                 ) : (
                   <div className="flex h-full min-h-[150px] flex-col justify-between p-5 md:p-7">{inner}</div>
                 )}
@@ -84,7 +84,7 @@ export default function GroceryHome({ l }: { l: Locale }) {
         </ul>
       </section>
 
-      <section id="rayon-epices" className="scroll-mt-16 bg-paper">
+      <section id="shelf" className="scroll-mt-16 bg-paper">
         <div className="mx-auto max-w-[1400px] px-4 py-16 md:px-10 md:py-24 lg:py-[4.5rem]">
           <div className="grid gap-6 border-b border-ink pb-8 md:grid-cols-12 md:items-end">
             <h2 className="font-display text-[48px] leading-[0.95] md:col-span-6 md:text-[80px] lg:text-[60px]"><em>{t.shelf}</em></h2>

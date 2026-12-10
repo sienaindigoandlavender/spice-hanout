@@ -1,5 +1,5 @@
 // Spice Hanout, the little grocery (Jacqueline, 9-10 Dec 2026): no Shopify. Our own catalogue,
-// our own basket, cash on delivery in Marrakech. French first, English second.
+// our own basket, cash on delivery in Marrakech. English first (US and UK expats, Jacqueline 10 Dec 2026), French by courtesy.
 //
 // The shelf (10 Dec 2026): the world's blends only, a short shelf of twelve (Jacqueline: "Short shelf").
 // The house blends and the other world blends stay in the code but are off the shelf.
@@ -101,7 +101,7 @@ export function perHundred(price: number, weight: string): string | null {
   return `${Math.round((price / parseFloat(g[1])) * 100)} DH / 100 g`;
 }
 
-// Product page addresses: French at /epices/<slug>, English at /en/spices/<slug>.
-export const productHref = (slug: string, l: Locale) => (l === "fr" ? `/epices/${slug}` : `/en/spices/${slug}`);
-export const basketHref = (l: Locale) => (l === "fr" ? "/panier" : "/basket");
+// Product page addresses: English at /spices/<slug> (US and UK expats first), French at /fr/epices/<slug>.
+export const productHref = (slug: string, l: Locale) => (l === "fr" ? `/fr/epices/${slug}` : `/spices/${slug}`);
+export const basketHref = (l: Locale) => (l === "fr" ? "/fr/panier" : "/basket");
 

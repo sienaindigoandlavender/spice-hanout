@@ -47,7 +47,7 @@ export default function BasketView({ l }: { l: Locale }) {
   const items = lines.map((x) => ({ ...x, b: SHELF_ITEMS.find((s) => s.handle === x.handle) })).filter((x) => x.b);
   const subtotal = items.reduce((s, x) => s + x.b!.price * x.qty, 0);
   const delivery = deliveryFor(subtotal);
-  const home = l === "fr" ? "/" : "/en";
+  const home = l === "fr" ? "/fr" : "/";
 
   async function order(e: React.FormEvent) {
     e.preventDefault();
@@ -70,7 +70,7 @@ export default function BasketView({ l }: { l: Locale }) {
     <section className="mx-auto max-w-[900px] px-4 py-16 md:px-10 md:py-24">
       <h1 className="font-display text-[52px] leading-none md:text-[72px]">{t.title}</h1>
       {items.length === 0 ? (
-        <p className="mt-8 text-[18px]">{t.empty} <Link href={`${home}#rayon-epices`} className="underline underline-offset-4">{t.see}</Link>.</p>
+        <p className="mt-8 text-[18px]">{t.empty} <Link href={`${home}#shelf`} className="underline underline-offset-4">{t.see}</Link>.</p>
       ) : (
         <>
           <ul className="mt-10 border-t border-ink">

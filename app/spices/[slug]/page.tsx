@@ -10,16 +10,16 @@ export const generateStaticParams = () => SHELF_ITEMS.map((b) => ({ slug: b.hand
 export async function generateMetadata({ params }: { params: Promise<{ slug: string }> }): Promise<Metadata> {
   const { slug } = await params;
   const b = shelfItem(slug);
-  return b ? { title: `${b.name}, ${b.weight}`, description: b.line, alternates: { canonical: `/en/spices/${slug}`, languages: { fr: `/epices/${slug}`, en: `/en/spices/${slug}` } } } : {};
+  return b ? { title: `${b.name}, ${b.weight}`, description: b.line, alternates: { canonical: `/spices/${slug}`, languages: { en: `/spices/${slug}`, fr: `/fr/epices/${slug}` } } } : {};
 }
 
 export default async function Spice({ params }: { params: Promise<{ slug: string }> }) {
   const b = shelfItem((await params).slug);
   if (!b) notFound();
   return (
-    <div lang="en">
+    <>
       <ProductView b={b} l="en" />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(productLd(b, "en", SITE)) }} />
-    </div>
+    </>
   );
 }

@@ -15,7 +15,7 @@ export default function ProductView({ b, l }: { b: ShelfItem; l: Locale }) {
   const per = perHundred(b.price, b.weight);
   const others = SHELF_ITEMS.filter((x) => x.handle !== b.handle).slice(0, 4);
   const reads = entriesForBlend(b.handle).slice(0, 3);
-  const home = l === "fr" ? "/#rayon-epices" : "/en#rayon-epices";
+  const home = l === "fr" ? "/fr#shelf" : "/#shelf";
 
   return (
     <>

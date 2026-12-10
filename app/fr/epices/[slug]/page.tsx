@@ -10,16 +10,16 @@ export const generateStaticParams = () => SHELF_ITEMS.map((b) => ({ slug: b.hand
 export async function generateMetadata({ params }: { params: Promise<{ slug: string }> }): Promise<Metadata> {
   const { slug } = await params;
   const b = shelfItem(slug);
-  return b ? { title: `${b.fr.name}, ${b.weight}`, description: b.fr.line, alternates: { canonical: `/epices/${slug}`, languages: { fr: `/epices/${slug}`, en: `/en/spices/${slug}` } } } : {};
+  return b ? { title: `${b.fr.name}, ${b.weight}`, description: b.fr.line, alternates: { canonical: `/fr/epices/${slug}`, languages: { en: `/spices/${slug}`, fr: `/fr/epices/${slug}` } } } : {};
 }
 
 export default async function Epice({ params }: { params: Promise<{ slug: string }> }) {
   const b = shelfItem((await params).slug);
   if (!b) notFound();
   return (
-    <>
+    <div lang="fr">
       <ProductView b={b} l="fr" />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(productLd(b, "fr", SITE)) }} />
-    </>
+    </div>
   );
 }

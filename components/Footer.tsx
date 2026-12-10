@@ -6,13 +6,13 @@ import { localeOf } from "@/lib/locale";
 
 const COLS = {
   fr: [
-    { title: "L'épicerie", links: [["Épices du monde", "/#rayon-epices"], ["Panier", "/panier"]] },
+    { title: "L'épicerie", links: [["Épices du monde", "/fr#shelf"], ["Panier", "/fr/panier"]] },
     { title: "Lire", links: [["Le magazine", "/magazine"], ["À propos (en anglais)", "/about"]] },
-    { title: "Aide", links: [["Livraison et paiement", "/livraison"], ["Retours", "/returns"], ["Questions", "/faq"], ["Professionnels", "/contact?topic=Wholesale"], ["Cadeaux et mariages", "/contact?topic=Gifts%20and%20weddings"], ["Contact", "/contact"]] },
+    { title: "Aide", links: [["Livraison et paiement", "/fr/livraison"], ["Retours", "/returns"], ["Questions", "/faq"], ["Professionnels", "/contact?topic=Wholesale"], ["Cadeaux et mariages", "/contact?topic=Gifts%20and%20weddings"], ["Contact", "/contact"]] },
     { title: "Mentions", links: [["Confidentialité", "/privacy"], ["Conditions de vente", "/terms"]] },
   ],
   en: [
-    { title: "The grocery", links: [["Spices of the world", "/en#rayon-epices"], ["Basket", "/basket"]] },
+    { title: "The grocery", links: [["Spices of the world", "/#shelf"], ["Basket", "/basket"]] },
     { title: "Read", links: [["The magazine", "/magazine"], ["About us", "/about"], ["How we write about spices", "/notes"]] },
     { title: "Help", links: [["Delivery and payment", "/shipping"], ["Returns", "/returns"], ["Questions", "/faq"], ["Wholesale", "/contact?topic=Wholesale"], ["Gifts and weddings", "/contact?topic=Gifts%20and%20weddings"], ["Contact", "/contact"]] },
     { title: "Small print", links: [["Privacy", "/privacy"], ["Terms of sale", "/terms"]] },

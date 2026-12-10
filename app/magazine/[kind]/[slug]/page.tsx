@@ -99,7 +99,7 @@ export default async function EntryPage({ params }: { params: Promise<{ kind: st
               <div className="mt-5 space-y-10">
                 {blends.map((b) => (
                   <div key={b.handle}>
-                    <Link href={`/en/spices/${b.handle}`} className="block" style={{ background: b.colour }}>{b.image && <img src={smallShot(b.image)} alt={b.name} loading="lazy" draggable={false} className="block h-auto w-full" />}</Link>
+                    <Link href={`/spices/${b.handle}`} className="block" style={{ background: b.colour }}>{b.image && <img src={smallShot(b.image)} alt={b.name} loading="lazy" draggable={false} className="block h-auto w-full" />}</Link>
                     <p className="mt-4 text-[15px]">{b.line.split(".")[0]}.</p>
                     <div className="mt-4"><AddButton handle={b.handle} price={b.price} fr={false} /></div>
                   </div>
