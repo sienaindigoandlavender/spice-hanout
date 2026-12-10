@@ -1,4 +1,5 @@
 import Link from "next/link";
+import Alternate from "./Alternate";
 import { KIND_ONE, inkFor, type Entry } from "@/lib/magazine";
 
 // A magazine card: a field in the colour of the food, the title set in it, the dek underneath.
@@ -7,8 +8,7 @@ export default function EntryCard({ e, big = false }: { e: Entry; big?: boolean 
     return (
       <Link href={`/magazine/${e.kind}/${e.slug}`} className="group block">
         <div className={`relative overflow-hidden ${big ? "aspect-[4/3] md:aspect-[16/9]" : "aspect-square"}`} style={{ background: e.tint }}>
-          {/* eslint-disable-next-line @next/next/no-img-element */}
-          <img src={e.image} alt={e.title} loading="lazy" className="h-full w-full object-cover transition-transform duration-700 group-hover:scale-[1.02]" />
+          <Alternate a={e.image} b={e.life} alt={e.title} className="h-full w-full" every={5000} />
         </div>
         <p className="mt-4 font-mono text-[12px] uppercase tracking-[0.14em]">{KIND_ONE[e.kind]}</p>
         <p className={`mt-1 font-display leading-[1.02] group-hover:italic ${big ? "text-[36px] md:text-[56px]" : "text-[26px] md:text-[28px]"}`}>{e.title}</p>

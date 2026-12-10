@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import Alternate from "@/components/Alternate";
 import { notFound } from "next/navigation";
 import { KIND_ONE, KIND_MANY, allEntries, entry, relatedOf, inlineHtml, fmtDate, inkFor } from "@/lib/magazine";
 import { MOMENTS } from "@/lib/blends";
@@ -67,19 +68,12 @@ export default async function EntryPage({ params }: { params: Promise<{ kind: st
           </div>
           {e.image && (
             <div className="md:col-span-5">
-              {/* eslint-disable-next-line @next/next/no-img-element */}
-              <img src={e.image} alt={e.title} className="aspect-square w-full object-cover" />
+              <Alternate a={e.image} b={e.life} alt={e.title} className="aspect-square w-full" />
             </div>
           )}
         </div>
       </header>
 
-      {e.life && (
-        <figure className="mx-auto max-w-[1400px] px-4 pt-16 md:px-10 md:pt-24">
-          {/* eslint-disable-next-line @next/next/no-img-element */}
-          <img src={e.life} alt={`${e.title} at the table`} loading="lazy" className="aspect-[3/2] w-full object-cover" />
-        </figure>
-      )}
       <div className="mx-auto grid max-w-[1400px] gap-12 px-4 py-16 md:grid-cols-12 md:px-10 md:py-24">
         <div className="md:col-span-7">
           {e.kind === "recipes" && (e.ingredients?.length || e.steps?.length) ? (
