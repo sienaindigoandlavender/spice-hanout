@@ -45,6 +45,7 @@ export const AISLES: { key: string; fr: string; en: string; frWhat: string; enWh
   { key: "japon-coree", fr: "Japon et Corée", en: "Japanese and Korean", frWhat: "Miso, gochujang, nori", enWhat: "Miso, gochujang, nori", live: false },
   { key: "inde", fr: "Cuisine indienne", en: "Indian", frWhat: "Chutneys, pickles, basmati", enWhat: "Chutneys, pickles, basmati", live: false },
   { key: "mexique", fr: "Cuisine mexicaine", en: "Mexican", frWhat: "Tortillas, salsas, chipotle", enWhat: "Tortillas, salsas, chipotle", live: false },
+  { key: "italie", fr: "Cuisine italienne", en: "Italian", frWhat: "Pâtes, pesto, tomates San Marzano", enWhat: "Pasta, pesto, San Marzano tomatoes", live: false },
   { key: "france", fr: "Cuisine française", en: "French", frWhat: "Tapenade, moutarde de Dijon, cornichons", enWhat: "Tapenade, Dijon mustard, cornichons", live: false },
   { key: "epicerie", fr: "L'épicerie", en: "The pantry", frWhat: "Ce qui manque loin de chez soi", enWhat: "What you miss from home", live: false },
   { key: "plats", fr: "Plats à emporter", en: "Ready to eat", frWhat: "Cuisinés ici, à réchauffer chez vous", enWhat: "Cooked here, warmed at home", live: false },
