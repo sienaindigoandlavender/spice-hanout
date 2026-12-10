@@ -24,6 +24,10 @@ export const FREE_DELIVERY_OVER_DH = 500;
 export const DELIVERY_CITIES = ["Marrakech"];
 export const deliveryFor = (subtotal: number) => (subtotal > FREE_DELIVERY_OVER_DH ? 0 : DELIVERY_FEE_DH);
 
+// PayPal does not take dirhams: online payments are charged in euros at the house rate (the same 10.8 DH = €1 as Zfriti's Table).
+export const MAD_PER_EUR = 10.8;
+export const eurFor = (dh: number) => Math.ceil((dh / MAD_PER_EUR) * 100) / 100;
+
 /** The switch: orders are taken only when NEXT_PUBLIC_ORDERS_OPEN=true in Vercel. Until then the basket says "soon". */
 export const ORDERS_OPEN = process.env.NEXT_PUBLIC_ORDERS_OPEN === "true";
 

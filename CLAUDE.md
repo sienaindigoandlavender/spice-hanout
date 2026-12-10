@@ -1,6 +1,6 @@
 # Spice Hanout (spicehanout.com) — notes for Claude
 
-Jacqueline's little grocery in Marrakech (since 9-10 Dec 2026; it began on 3 Nov 2026 as a spice house on headless Shopify). Next.js on Vercel, no Shopify: our own catalogue, basket and cash-on-delivery order, orders in Supabase. ENGLISH FIRST (Jacqueline, 10 Dec 2026, 19:20: "I am hoping to target the US and UK expats primarily, the French is by courtesy"; supersedes French first). Name: Spice Hanout stays (Jacqueline, 10 Dec 2026 19:33: "then we keep spicehanout", once the shop went English first; The Pantry / Le Pantry dropped). Domain spicehanout.com not bought yet ($11.90 a year on Vercel).
+Jacqueline's little grocery in Marrakech (since 9-10 Dec 2026; it began on 3 Nov 2026 as a spice house on headless Shopify). Next.js on Vercel, no Shopify: our own catalogue, basket and cash-on-delivery order, orders in Supabase. ENGLISH FIRST (Jacqueline, 10 Dec 2026, 19:20: "I am hoping to target the US and UK expats primarily, the French is by courtesy"; supersedes French first). Name: Spice Hanout stays (Jacqueline, 10 Dec 2026 19:33: "then we keep spicehanout", once the shop went English first; The Pantry / Le Pantry dropped). Domain spicehanout.com bought 10 Dec 2026 on Vercel ($11.90 a year, auto-renew); www.spicehanout.com serves the site, the bare domain redirects.
 
 ## The grocery (10 Dec 2026) — READ FIRST, it overrides the older sections below where they disagree
 - Grocery first (Jacqueline: "Grocery first"): the home (`components/GroceryHome.tsx`) leads with the aisles (`AISLES` in `lib/shop.ts`: Épices du monde open; Dattes et fruits secs, L'épicerie, Plats à emporter shown "Bientôt"), then the shelf, how it works, the magazine. The hours of the day (Morning/Midday/Evening, HourHero, the tins) are no longer the home; their code stays.
@@ -12,6 +12,9 @@ Jacqueline's little grocery in Marrakech (since 9-10 Dec 2026; it began on 3 Nov
 - Orders: basket form (`BasketView.tsx`) → `/api/order` → Supabase `shop_orders` (`supabase/migrations/001_shop_orders.sql`, Riad di Siena project, run once by Jacqueline) + email to `CONTACT_TO` (hello@zfriti.com for now) from `CONTACT_FROM` (bookings@riaddisiena.com via Resend), confirmation to the customer in their language. Numbers SH-YYMMDD-1234. If the table is missing the email still carries the order.
 - The switch: `NEXT_PUBLIC_ORDERS_OPEN=true` in Vercel (then redeploy) opens the order form; until then the basket says the shop opens very soon.
 - Newsletter: email to CONTACT_TO (no Shopify).
+- PayPal (Jacqueline, 10 Dec 2026): the basket offers "Pay now (card or PayPal)" next to cash on delivery once `NEXT_PUBLIC_PAYPAL_CLIENT_ID` is set. `components/PayPalPay.tsx` (PayPal's buttons, EUR) → `/api/paypal/create` (prices the basket on the server, charges `eurFor(total)` = DH / `MAD_PER_EUR` 10.8, rounded up to the cent) → `/api/paypal/capture` (captures, checks status, currency and amount, then saves the order as status `paid`, payment `paypal`, and emails). Nothing is saved before the capture. Shared order logic in `lib/order.ts`. Columns from `supabase/migrations/002_shop_orders_paypal.sql`. Env: `NEXT_PUBLIC_PAYPAL_CLIENT_ID`, `PAYPAL_CLIENT_SECRET`, `PAYPAL_ENV=live`.
+- Email: sender `CONTACT_FROM` = Spice Hanout <hello@spicehanout.com> (domain in the Resend account jackieindigo21, DNS on Vercel); `RESEND_API_KEY` is that account's key.
+- Shopify disconnected (10 Dec 2026): the old env vars were renamed *_UNUSED; Jacqueline cancels the Shopify store in6sgc-sh.myshopify.com herself.
 
 
 ## The idea

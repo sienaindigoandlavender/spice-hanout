@@ -8,6 +8,9 @@ export type OrderLine = { slug: string; name: string; weight: string; qty: numbe
 export type Order = {
   number: string; locale: string; name: string; phone: string; email: string | null; city: string; address: string;
   notes: string | null; lines: OrderLine[]; subtotal: number; delivery: number; total: number;
+  status?: "new" | "paid";
+  payment?: "cod" | "paypal";
+  paypal_order_id?: string; paypal_capture_id?: string; paid_amount?: number; paid_currency?: string;
 };
 
 export async function insertOrder(o: Order) {
