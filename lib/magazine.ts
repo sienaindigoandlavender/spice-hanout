@@ -44,6 +44,7 @@ export interface Entry {
   steps?: string[];
   html: string;
   image?: string;
+  life?: string;
 }
 
 const ROOT = path.join(process.cwd(), "content", "magazine");
@@ -55,6 +56,10 @@ const SPICE_SHOT: Record<string, string> = {
   "coriander-seed": "coriander-seeds", cumin: "cumin-seeds", ginger: "ground-ginger", "nutmeg-and-mace": "nutmeg", oregano: "oregano",
   paprika: "sweet-paprika", turmeric: "turmeric", "wild-thyme": "thyme",
 };
+function lifeFor(kind: Kind, slug: string): string | undefined {
+  const f = path.join(process.cwd(), "public", "magazine", kind, `${slug}-life.webp`);
+  return fs.existsSync(f) ? `/magazine/${kind}/${slug}-life.webp` : undefined;
+}
 function imageFor(kind: Kind, slug: string): string | undefined {
   const pub = path.join(process.cwd(), "public");
   if (fs.existsSync(path.join(pub, "magazine", kind, `${slug}.webp`))) return `/magazine/${kind}/${slug}.webp`;
@@ -116,6 +121,7 @@ export function allEntries(): Entry[] {
       ingredients: data.ingredients,
       steps: (data.steps as string[] | undefined)?.map((s) => resolveLinks(s, all)),
       image: imageFor(kind, slug),
+      life: lifeFor(kind, slug),
       html: String(remark().use(remarkGfm).use(remarkHtml).processSync(resolveLinks(body, all))),
     }))
     .sort((a, b) => (a.date < b.date ? 1 : -1));
