@@ -74,11 +74,12 @@ export default function GroceryHome({ l }: { l: Locale }) {
         <div className="mx-auto max-w-[1400px] px-4 py-16 text-center md:px-10 md:py-24 lg:py-[4.5rem]">
           <Kicker>{t.aislesKicker}</Kicker>
           <Title>{t.aislesTitle}</Title>
-          <ul className="mx-auto mt-12 grid max-w-[1100px] grid-cols-2 gap-4 md:grid-cols-4 md:gap-6">
+          <ul className="mx-auto mt-12 grid max-w-[1200px] grid-cols-2 gap-4 md:grid-cols-3 md:gap-6 lg:grid-cols-5">
             {AISLES.map((a) => (
               <li key={a.key} className="border border-ink/90 bg-bone">
                 <a href={a.live ? "#shelf" : undefined} className={`flex min-h-[160px] flex-col items-center justify-center gap-4 p-6 ${a.live ? "transition-colors hover:bg-ink hover:text-bone" : "cursor-default"}`}>
                   <span className="font-display text-[22px] leading-tight md:text-[26px]">{a[l]}</span>
+                  <span className="text-[14px] italic leading-snug">{l === "fr" ? a.frWhat : a.enWhat}</span>
                   <span className={`font-mono text-[11px] uppercase tracking-[0.18em] ${a.live ? "underline underline-offset-4" : ""}`}>{a.live ? t.open : t.soon}</span>
                 </a>
               </li>
