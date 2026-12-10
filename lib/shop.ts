@@ -34,8 +34,9 @@ export const ORDERS_OPEN = process.env.NEXT_PUBLIC_ORDERS_OPEN === "true";
 // The aisles of the grocery. Only the spices are open; the rest show as "soon" so the shop reads as an épicerie.
 export const AISLES: { key: string; fr: string; en: string; frWhat: string; enWhat: string; live: boolean }[] = [
   { key: "epices", fr: "Épices du monde", en: "Spices of the world", frWhat: "Douze mélanges, moulus à la commande", enWhat: "Twelve blends, ground to order", live: true },
+  { key: "simples", fr: "Épices et herbes", en: "Single spices and herbs", frWhat: "Cumin en graines ou moulu, curcuma, paprika, origan", enWhat: "Cumin seeds or ground, turmeric, paprika, oregano", live: false },
   { key: "fruits-secs", fr: "Fruits secs", en: "Dried fruit", frWhat: "Dattes, figues, abricots, raisins", enWhat: "Dates, figs, apricots, raisins", live: false },
-  { key: "noix", fr: "Noix et graines", en: "Nuts and seeds", frWhat: "Amandes, noix, pistaches, graines de courge", enWhat: "Almonds, walnuts, pistachios, pumpkin seeds", live: false },
+  { key: "noix", fr: "Noix et graines", en: "Nuts and seeds", frWhat: "Pistaches, amandes, cacahuètes, sésame, graines de courge", enWhat: "Pistachios, almonds, peanuts, sesame, pumpkin seeds", live: false },
   { key: "epicerie", fr: "L'épicerie", en: "The pantry", frWhat: "Ce qui manque loin de chez soi", enWhat: "What you miss from home", live: false },
   { key: "plats", fr: "Plats à emporter", en: "Ready to eat", frWhat: "Cuisinés ici, à réchauffer chez vous", enWhat: "Cooked here, warmed at home", live: false },
 ];

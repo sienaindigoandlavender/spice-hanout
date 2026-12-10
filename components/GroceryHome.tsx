@@ -74,7 +74,7 @@ export default function GroceryHome({ l }: { l: Locale }) {
         <div className="mx-auto max-w-[1400px] px-4 py-16 text-center md:px-10 md:py-24 lg:py-[4.5rem]">
           <Kicker>{t.aislesKicker}</Kicker>
           <Title>{t.aislesTitle}</Title>
-          <ul className="mx-auto mt-12 grid max-w-[1200px] grid-cols-2 gap-4 md:grid-cols-3 md:gap-6 lg:grid-cols-5">
+          <ul className="mx-auto mt-12 grid max-w-[1200px] grid-cols-2 gap-4 md:grid-cols-3 md:gap-6">
             {AISLES.map((a) => (
               <li key={a.key} className="border border-ink/90 bg-bone">
                 <a href={a.live ? "#shelf" : undefined} className={`flex min-h-[160px] flex-col items-center justify-center gap-4 p-6 ${a.live ? "transition-colors hover:bg-ink hover:text-bone" : "cursor-default"}`}>
