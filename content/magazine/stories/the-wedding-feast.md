@@ -1,4 +1,5 @@
 ---
+draft: true   # parked 10 Dec 2026: Moroccan food is Zfriti's ground; Spice Hanout writes the expat home kitchen
 title: "The wedding feast"
 dek: "Dates and milk at the door, sweets at ten, pastilla at two in the morning. A Moroccan wedding feeds you all night and saves the best for last."
 date: "2026-11-20"

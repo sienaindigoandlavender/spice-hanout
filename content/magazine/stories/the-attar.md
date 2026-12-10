@@ -1,4 +1,5 @@
 ---
+draft: true   # parked 10 Dec 2026: Moroccan food is Zfriti's ground; Spice Hanout writes the expat home kitchen
 title: "The attar"
 dek: "In Fez the perfume seller and the spice seller are the same man, and a sultan once named a school after his street."
 date: "2026-11-28"

@@ -1,4 +1,5 @@
 ---
+draft: true   # parked 10 Dec 2026: Moroccan food is Zfriti's ground; Spice Hanout writes the expat home kitchen
 title: "The second helping"
 dek: "Nobody at a Moroccan table asks if you are still hungry. They just fill the plate again."
 date: 2026-11-03

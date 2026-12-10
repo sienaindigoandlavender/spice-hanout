@@ -1,4 +1,5 @@
 ---
+draft: true   # parked 10 Dec 2026: Moroccan food is Zfriti's ground; Spice Hanout writes the expat home kitchen
 title: "Golden Hour eggs"
 dek: "Soft eggs in a small clay dish, olive oil, warm bread. A breakfast that refuses to rush."
 date: 2026-10-26

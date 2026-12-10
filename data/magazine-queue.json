@@ -1,21 +1,86 @@
 {
-  "_how": "The editor writes one piece a day: stories on even days, spices on odd days, from the top of each list, then moves it to done with the date. Jacqueline or the editor may add, reorder or cut. Recipes are never written by the editor: they go to recipes_for_zahra.",
+  "_how": "The editor writes one piece a day from the top of stories (timely pieces first, see 'when'), then moves it to done with the date. Expat home kitchen only (docs/magazine-editor.md). Recipes with quantities go to recipes_for_jacqueline.",
   "stories": [
-    { "slug": "the-ewer-and-the-basin", "angle": "Hand washing at the table: the brass kettle and basin carried round before and after the meal, the towel. Penn Museum holds a Moroccan kettle and basin from the 1898 Williams expedition, noted as used to wash hands at meals. Blends: dusk, sweet-tagine.", "note": "Skipped 2026-12-02: already told in stories/why-we-eat-from-one-dish. Needs a fresh angle or cut." },
-    { "slug": "the-nafar", "angle": "The nafar: the Ramadan horn player who walks the old medina at 3am to wake people for the pre-dawn meal, thanked with sugar and coins, now rare outside the old cities (Africanews 2024). Blends: spiced-coffee, golden-hour.", "note": "Skipped 2026-12-02: already told in stories/the-ramadan-table. Needs a fresh angle or cut." },
-    { "slug": "the-griddle-shop", "angle": "The wardrobe-sized msemen and harcha shops of the medina, usually run by women, a coin or two a square, honey and butter or khlii inside. Blends: golden-hour, kemoun.", "note": "Skipped 2026-12-02: already told in stories/breakfast-is-slow-here. Needs a fresh angle or cut." },
-    { "slug": "the-gazelle-horns", "angle": "Kaab el ghazal: the almond and rosewater crescents relatives bake weeks before a wedding, and the Almohad-era dough with anise (Yabiladi, 2025). Blends: sweet-tagine.", "note": "Skipped 2026-12-02: already told in stories/the-wedding-feast. Needs a fresh angle or cut." },
-    { "slug": "the-mokhfia", "angle": "The glazed couscous bowl of Fez: Harvard Art Museums holds an 18th-century red earthenware mokhfia painted with a pomegranate in blue, yellow and green; the grain piled over it, the picture eaten back into view. Blends: ras-el-hanout, sweet-tagine.", "note": "Skipped 2026-12-02: already told in stories/the-keskas-and-the-potter. Needs a fresh angle or cut." },
-    { "slug": "the-mills-of-chichaoua", "angle": "The Saadian sugar ruins by the oued Chichaoua and in the Souss around Taroudant: water-driven mills of the late 16th century, eighteen working by 1600, quiet by about 1610 (Rosenberger, Hesperis-Tamuda 2017). Blends: sweet-tagine.", "note": "Skipped 2026-12-02: already told in stories/the-sugar-loaf. Needs a fresh angle or cut." },
-    { "slug": "the-sfenj-man", "angle": "The morning sfenj fryer: rings of dough dropped into oil, threaded on a palm frond to carry home, eaten with sugar or honey alongside tea. Verify on reliable sources. Blends: spiced-coffee, golden-hour." }
+    {
+      "slug": "christmas-dinner-in-marrakech",
+      "when": "publish by 15 Dec",
+      "angle": "Turkey, stuffing and sprouts in Marrakech: where a whole bird and the trimmings can be found (verified shops only), what to swap, the oven question in a riad kitchen. Blends: pumpkin-pie, montreal-steak."
+    },
+    {
+      "slug": "mulled-and-merry",
+      "when": "publish by 18 Dec",
+      "angle": "The smell of a northern December in a Marrakech flat: spiced drinks without the pub, chai as the warm cup, gingerbread spices. Blends: chai, pumpkin-pie."
+    },
+    {
+      "slug": "new-year-snacks",
+      "when": "publish by 28 Dec",
+      "angle": "A New Year's Eve spread from home: ranch dip, everything-bagel crackers, spiced nuts, dukkah with good oil. Blends: ranch, montreal-bagel, dukkah."
+    },
+    {
+      "slug": "burns-night-far-from-scotland",
+      "when": "publish by 15 Jan",
+      "angle": "Haggis is not happening, so what is: neeps, tatties, a peppery lamb stand-in, the whisky question handled lightly. Blends: montreal-steak."
+    },
+    {
+      "slug": "super-bowl-sunday-in-marrakech",
+      "when": "publish by 1 Feb",
+      "angle": "Wings, chilli, nachos at kick-off at 11 pm Morocco time: what works here. Blends: taco, ranch."
+    },
+    {
+      "slug": "pancake-day",
+      "when": "publish by 10 Feb",
+      "angle": "Shrove Tuesday crêpes and American stacks, and the Moroccan cousins (msemen, baghrir) as the friendly swap. Blends: chai, pumpkin-pie."
+    },
+    {
+      "slug": "where-to-find-cheddar",
+      "angle": "The cheese question: what Marrakech sells, the best swaps for cheddar, cream cheese and parmesan in each dish."
+    },
+    {
+      "slug": "buttermilk-and-other-ghosts",
+      "angle": "Buttermilk, sour cream, double cream, golden syrup, maple: what each does in a recipe and the closest thing in a Moroccan supermarket or dairy (lben, raib, jben)."
+    },
+    {
+      "slug": "taco-night-from-the-souk",
+      "angle": "Taco night built from the market: tortillas or the msemen trick, beans, the salsa that works with Moroccan tomatoes. Blends: taco."
+    },
+    {
+      "slug": "the-sunday-roast",
+      "angle": "A proper roast in a small oven: the cut to ask the butcher for, Yorkshire puddings in a tagine-shaped world, gravy. Blends: montreal-steak."
+    },
+    {
+      "slug": "how-the-butcher-works",
+      "angle": "Ordering meat in Marrakech as a newcomer: whole versus cuts, asking for mince, the words that help (Darija and French), halal as the norm. Practical, never mocking."
+    },
+    {
+      "slug": "shawarma-friday",
+      "angle": "The weekly street craving made at home: chicken thighs, the yoghurt, the flatbread from the corner bakery. Blends: shawarma."
+    }
   ],
   "spices": [
-    { "slug": "orange-blossom", "angle": "Zhar: bitter orange flowers distilled into the water sprinkled on guests and stirred into pastries and tea. Blends: dusk." },
-    { "slug": "long-pepper", "angle": "The catkin-shaped pepper the Romans prized before black, still a show-off name in a good ras el hanout. Blends: ras-el-hanout." },
-    { "slug": "allspice", "angle": "Allspice in a good ras el hanout: the Caribbean berry that smells of clove, cinnamon and nutmeg at once, and how it reached the souk. Blends: ras-el-hanout." },
-    { "slug": "anise", "angle": "Nafaa: green anise seed in the bread dough, the gazelle horns and the spiced coffee. Blends: spiced-coffee, sweet-tagine." },
-    { "slug": "nigella", "angle": "Sanouj: the black seed scattered over bread and cheese, named after onions and cumin and related to neither. Blends: moroccan-zaatar." },
-    { "slug": "grains-of-paradise", "angle": "The peppery West African seed in a good ras el hanout, carried north across the Sahara and sold in medieval Europe as melegueta pepper. Blends: ras-el-hanout." }
+    {
+      "slug": "orange-blossom",
+      "angle": "Zhar: bitter orange flowers distilled into the water sprinkled on guests and stirred into pastries and tea. Blends: dusk."
+    },
+    {
+      "slug": "long-pepper",
+      "angle": "The catkin-shaped pepper the Romans prized before black, still a show-off name in a good ras el hanout. Blends: ras-el-hanout."
+    },
+    {
+      "slug": "allspice",
+      "angle": "Allspice in a good ras el hanout: the Caribbean berry that smells of clove, cinnamon and nutmeg at once, and how it reached the souk. Blends: ras-el-hanout."
+    },
+    {
+      "slug": "anise",
+      "angle": "Nafaa: green anise seed in the bread dough, the gazelle horns and the spiced coffee. Blends: spiced-coffee, sweet-tagine."
+    },
+    {
+      "slug": "nigella",
+      "angle": "Sanouj: the black seed scattered over bread and cheese, named after onions and cumin and related to neither. Blends: moroccan-zaatar."
+    },
+    {
+      "slug": "grains-of-paradise",
+      "angle": "The peppery West African seed in a good ras el hanout, carried north across the Sahara and sold in medieval Europe as melegueta pepper. Blends: ras-el-hanout."
+    }
   ],
   "recipes_for_zahra": [
     "Chicken with preserved lemon and olives (Ras el Hanout, Golden Hour)",
@@ -43,46 +108,252 @@
     "Evening harira finished with the tadouira ribbon, lemon and dates on the side (Golden Hour)"
   ],
   "done": [
-    { "slug": "the-second-helping", "kind": "stories", "date": "2026-11-03" },
-    { "slug": "three-meals", "kind": "stories", "date": "2026-11-03" },
-    { "slug": "bread-round-the-plate", "kind": "stories", "date": "2026-11-03" },
-    { "slug": "head-of-the-shop", "kind": "stories", "date": "2026-11-03" },
-    { "slug": "cumin", "kind": "spices", "date": "2026-11-03" },
-    { "slug": "saffron", "kind": "spices", "date": "2026-11-03" },
-    { "slug": "cinnamon", "kind": "spices", "date": "2026-11-03" },
-    { "slug": "turmeric", "kind": "spices", "date": "2026-11-03" },
-    { "slug": "golden-hour-eggs", "kind": "recipes", "date": "2026-11-03" },
-    { "slug": "kemoun-carrots", "kind": "recipes", "date": "2026-11-03" },
-    { "slug": "lamb-and-prune-tagine", "kind": "recipes", "date": "2026-11-03" },
-    { "slug": "the-friday-couscous", "kind": "stories", "date": "2026-11-04" },
-    { "slug": "ginger", "kind": "spices", "date": "2026-11-05" },
-    { "slug": "tea-poured-from-a-height", "kind": "stories", "date": "2026-11-06" },
-    { "slug": "paprika", "kind": "spices", "date": "2026-11-07" },
-    { "slug": "the-spice-souk-at-dusk", "kind": "stories", "date": "2026-11-08" },
-    { "slug": "coriander-seed", "kind": "spices", "date": "2026-11-09" },
-    { "slug": "why-we-eat-from-one-dish", "kind": "stories", "date": "2026-11-10" },
-    { "slug": "cardamom", "kind": "spices", "date": "2026-11-11" },
-    { "slug": "the-ramadan-table", "kind": "stories", "date": "2026-11-12" },
-    { "slug": "wild-thyme", "kind": "spices", "date": "2026-11-13" },
-    { "slug": "the-communal-oven", "kind": "stories", "date": "2026-11-14" },
-    { "slug": "chilli", "kind": "spices", "date": "2026-11-15" },
-    { "slug": "the-tanjia-of-the-bachelors", "kind": "stories", "date": "2026-11-16" },
-    { "slug": "rose", "kind": "spices", "date": "2026-11-17" },
-    { "slug": "breakfast-is-slow-here", "kind": "stories", "date": "2026-11-18" },
-    { "slug": "lemon-verbena", "kind": "spices", "date": "2026-11-19" },
-    { "slug": "the-wedding-feast", "kind": "stories", "date": "2026-11-20" },
-    { "slug": "black-pepper", "kind": "spices", "date": "2026-11-21" },
-    { "slug": "the-hour-after-lunch", "kind": "stories", "date": "2026-11-22" },
-    { "slug": "nutmeg-and-mace", "kind": "spices", "date": "2026-11-23" },
-    { "slug": "the-keskas-and-the-potter", "kind": "stories", "date": "2026-11-24" },
-    { "slug": "white-pepper", "kind": "spices", "date": "2026-11-25" },
-    { "slug": "the-sugar-loaf", "kind": "stories", "date": "2026-11-26" },
-    { "slug": "caraway", "kind": "spices", "date": "2026-11-27" },
-    { "slug": "the-attar", "kind": "stories", "date": "2026-11-28" },
-    { "slug": "clove", "kind": "spices", "date": "2026-11-29" },
-    { "slug": "khlii-on-the-roof", "kind": "stories", "date": "2026-11-30" },
-    { "slug": "oregano", "kind": "spices", "date": "2026-12-01" },
-    { "slug": "the-snail-stall", "kind": "stories", "date": "2026-12-02" },
-    { "slug": "the-harira-stall", "kind": "stories", "date": "2026-12-04" }
+    {
+      "slug": "the-second-helping",
+      "kind": "stories",
+      "date": "2026-11-03"
+    },
+    {
+      "slug": "three-meals",
+      "kind": "stories",
+      "date": "2026-11-03"
+    },
+    {
+      "slug": "bread-round-the-plate",
+      "kind": "stories",
+      "date": "2026-11-03"
+    },
+    {
+      "slug": "head-of-the-shop",
+      "kind": "stories",
+      "date": "2026-11-03"
+    },
+    {
+      "slug": "cumin",
+      "kind": "spices",
+      "date": "2026-11-03"
+    },
+    {
+      "slug": "saffron",
+      "kind": "spices",
+      "date": "2026-11-03"
+    },
+    {
+      "slug": "cinnamon",
+      "kind": "spices",
+      "date": "2026-11-03"
+    },
+    {
+      "slug": "turmeric",
+      "kind": "spices",
+      "date": "2026-11-03"
+    },
+    {
+      "slug": "golden-hour-eggs",
+      "kind": "recipes",
+      "date": "2026-11-03"
+    },
+    {
+      "slug": "kemoun-carrots",
+      "kind": "recipes",
+      "date": "2026-11-03"
+    },
+    {
+      "slug": "lamb-and-prune-tagine",
+      "kind": "recipes",
+      "date": "2026-11-03"
+    },
+    {
+      "slug": "the-friday-couscous",
+      "kind": "stories",
+      "date": "2026-11-04"
+    },
+    {
+      "slug": "ginger",
+      "kind": "spices",
+      "date": "2026-11-05"
+    },
+    {
+      "slug": "tea-poured-from-a-height",
+      "kind": "stories",
+      "date": "2026-11-06"
+    },
+    {
+      "slug": "paprika",
+      "kind": "spices",
+      "date": "2026-11-07"
+    },
+    {
+      "slug": "the-spice-souk-at-dusk",
+      "kind": "stories",
+      "date": "2026-11-08"
+    },
+    {
+      "slug": "coriander-seed",
+      "kind": "spices",
+      "date": "2026-11-09"
+    },
+    {
+      "slug": "why-we-eat-from-one-dish",
+      "kind": "stories",
+      "date": "2026-11-10"
+    },
+    {
+      "slug": "cardamom",
+      "kind": "spices",
+      "date": "2026-11-11"
+    },
+    {
+      "slug": "the-ramadan-table",
+      "kind": "stories",
+      "date": "2026-11-12"
+    },
+    {
+      "slug": "wild-thyme",
+      "kind": "spices",
+      "date": "2026-11-13"
+    },
+    {
+      "slug": "the-communal-oven",
+      "kind": "stories",
+      "date": "2026-11-14"
+    },
+    {
+      "slug": "chilli",
+      "kind": "spices",
+      "date": "2026-11-15"
+    },
+    {
+      "slug": "the-tanjia-of-the-bachelors",
+      "kind": "stories",
+      "date": "2026-11-16"
+    },
+    {
+      "slug": "rose",
+      "kind": "spices",
+      "date": "2026-11-17"
+    },
+    {
+      "slug": "breakfast-is-slow-here",
+      "kind": "stories",
+      "date": "2026-11-18"
+    },
+    {
+      "slug": "lemon-verbena",
+      "kind": "spices",
+      "date": "2026-11-19"
+    },
+    {
+      "slug": "the-wedding-feast",
+      "kind": "stories",
+      "date": "2026-11-20"
+    },
+    {
+      "slug": "black-pepper",
+      "kind": "spices",
+      "date": "2026-11-21"
+    },
+    {
+      "slug": "the-hour-after-lunch",
+      "kind": "stories",
+      "date": "2026-11-22"
+    },
+    {
+      "slug": "nutmeg-and-mace",
+      "kind": "spices",
+      "date": "2026-11-23"
+    },
+    {
+      "slug": "the-keskas-and-the-potter",
+      "kind": "stories",
+      "date": "2026-11-24"
+    },
+    {
+      "slug": "white-pepper",
+      "kind": "spices",
+      "date": "2026-11-25"
+    },
+    {
+      "slug": "the-sugar-loaf",
+      "kind": "stories",
+      "date": "2026-11-26"
+    },
+    {
+      "slug": "caraway",
+      "kind": "spices",
+      "date": "2026-11-27"
+    },
+    {
+      "slug": "the-attar",
+      "kind": "stories",
+      "date": "2026-11-28"
+    },
+    {
+      "slug": "clove",
+      "kind": "spices",
+      "date": "2026-11-29"
+    },
+    {
+      "slug": "khlii-on-the-roof",
+      "kind": "stories",
+      "date": "2026-11-30"
+    },
+    {
+      "slug": "oregano",
+      "kind": "spices",
+      "date": "2026-12-01"
+    },
+    {
+      "slug": "the-snail-stall",
+      "kind": "stories",
+      "date": "2026-12-02"
+    },
+    {
+      "slug": "the-harira-stall",
+      "kind": "stories",
+      "date": "2026-12-04"
+    }
+  ],
+  "parked_moroccan_ideas": [
+    {
+      "slug": "the-ewer-and-the-basin",
+      "angle": "Hand washing at the table: the brass kettle and basin carried round before and after the meal, the towel. Penn Museum holds a Moroccan kettle and basin from the 1898 Williams expedition, noted as used to wash hands at meals. Blends: dusk, sweet-tagine.",
+      "note": "Skipped 2026-12-02: already told in stories/why-we-eat-from-one-dish. Needs a fresh angle or cut."
+    },
+    {
+      "slug": "the-nafar",
+      "angle": "The nafar: the Ramadan horn player who walks the old medina at 3am to wake people for the pre-dawn meal, thanked with sugar and coins, now rare outside the old cities (Africanews 2024). Blends: spiced-coffee, golden-hour.",
+      "note": "Skipped 2026-12-02: already told in stories/the-ramadan-table. Needs a fresh angle or cut."
+    },
+    {
+      "slug": "the-griddle-shop",
+      "angle": "The wardrobe-sized msemen and harcha shops of the medina, usually run by women, a coin or two a square, honey and butter or khlii inside. Blends: golden-hour, kemoun.",
+      "note": "Skipped 2026-12-02: already told in stories/breakfast-is-slow-here. Needs a fresh angle or cut."
+    },
+    {
+      "slug": "the-gazelle-horns",
+      "angle": "Kaab el ghazal: the almond and rosewater crescents relatives bake weeks before a wedding, and the Almohad-era dough with anise (Yabiladi, 2025). Blends: sweet-tagine.",
+      "note": "Skipped 2026-12-02: already told in stories/the-wedding-feast. Needs a fresh angle or cut."
+    },
+    {
+      "slug": "the-mokhfia",
+      "angle": "The glazed couscous bowl of Fez: Harvard Art Museums holds an 18th-century red earthenware mokhfia painted with a pomegranate in blue, yellow and green; the grain piled over it, the picture eaten back into view. Blends: ras-el-hanout, sweet-tagine.",
+      "note": "Skipped 2026-12-02: already told in stories/the-keskas-and-the-potter. Needs a fresh angle or cut."
+    },
+    {
+      "slug": "the-mills-of-chichaoua",
+      "angle": "The Saadian sugar ruins by the oued Chichaoua and in the Souss around Taroudant: water-driven mills of the late 16th century, eighteen working by 1600, quiet by about 1610 (Rosenberger, Hesperis-Tamuda 2017). Blends: sweet-tagine.",
+      "note": "Skipped 2026-12-02: already told in stories/the-sugar-loaf. Needs a fresh angle or cut."
+    },
+    {
+      "slug": "the-sfenj-man",
+      "angle": "The morning sfenj fryer: rings of dough dropped into oil, threaded on a palm frond to carry home, eaten with sugar or honey alongside tea. Verify on reliable sources. Blends: spiced-coffee, golden-hour."
+    }
+  ],
+  "recipes_for_jacqueline": [
+    "Ranch dip with lben or raib (quantities)",
+    "Montréal steak rub on a Moroccan entrecôte",
+    "Everything-bagel crackers from local flatbread",
+    "Chai concentrate for the fridge"
   ]
 }

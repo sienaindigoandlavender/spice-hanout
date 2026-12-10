@@ -1,4 +1,5 @@
 ---
+draft: true   # parked 10 Dec 2026: Moroccan food is Zfriti's ground; Spice Hanout writes the expat home kitchen
 title: "The hour after lunch"
 dek: "The dish is wiped clean, the shutters close halfway and the whole house lies down. Morocco keeps an hour for doing nothing."
 date: "2026-11-22"

@@ -1,4 +1,5 @@
 ---
+draft: true   # parked 10 Dec 2026: Moroccan food is Zfriti's ground; Spice Hanout writes the expat home kitchen
 title: "Lamb with prunes and almonds"
 dek: "The tagine for celebrations, sweet, slow and shamelessly rich."
 date: 2026-10-24

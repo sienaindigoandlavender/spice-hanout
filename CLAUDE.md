@@ -53,6 +53,10 @@ Jacqueline's little grocery in Marrakech (since 9-10 Dec 2026; it began on 3 Nov
 - 10 blends + the box "A Whole Day" (Golden Hour, Ras el Hanout, Sweet Tagine), all ACTIVE and published to the Headless channel in Shopify (MAD).
 - Prices copied from Zfriti's tin ladder (`zfriti/lib/blend-notes.ts`): ground blend 50 g 75 DH, herb 70 DH, dear ingredients (cardamom, rose, saffron pinch) 95 DH, saffron 1 g 95 DH, the box 240 DH. Change prices in Shopify only.
 
+## The Magazine: the expat home kitchen (Jacqueline, 10 Dec 2026: "good call, expat. They are not properly served in Morocco")
+- Reader: US and UK expats living in Marrakech. Subject: home food cooked in Morocco (holidays, swaps and finds, cooking with the 12 blends, settling in on the food side). Slow Morocco = the traveller, Zfriti = Moroccan food and where spices come from, Spice Hanout = what to cook tonight. Brief in `docs/magazine-editor.md`; new queue in `data/magazine-queue.json` (timely pieces first: Christmas, New Year, Burns Night, Super Bowl, Pancake Day).
+- The Moroccan stories and recipes written before (21 stories, 3 recipes) are `draft: true` (parked, not deleted); their unused ideas sit in `parked_moroccan_ideas` for Zfriti. The 18 spice pages stay.
+
 ## The Magazine (3 Nov 2026, built like Zfriti's)
 - Markdown in `content/magazine/{stories,spices,recipes}/<slug>.md`, read by `lib/magazine.ts` (gray-matter + remark). `draft: true` hides a file. Quote every frontmatter string (colons break YAML).
 - Frontmatter: title, dek (also the meta description), date, tint (page colour = the food; ink is chosen automatically), arabic, darija, hour, blends (handles: shown "From the shelf" with Add buttons, and the entry appears on those blend pages), related; recipes add serves, time, ingredients, steps.

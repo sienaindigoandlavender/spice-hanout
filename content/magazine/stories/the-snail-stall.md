@@ -1,4 +1,5 @@
 ---
+draft: true   # parked 10 Dec 2026: Moroccan food is Zfriti's ground; Spice Hanout writes the expat home kitchen
 title: "The snail stall"
 dek: "A cauldron of broth, a bowl of small striped shells, a toothpick and a crowd. The best soup in the square smells of liquorice."
 date: "2026-12-02"

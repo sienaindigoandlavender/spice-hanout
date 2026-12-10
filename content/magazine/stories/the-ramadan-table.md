@@ -1,4 +1,5 @@
 ---
+draft: true   # parked 10 Dec 2026: Moroccan food is Zfriti's ground; Spice Hanout writes the expat home kitchen
 title: "The Ramadan table"
 dek: "A month of eating by the sun: harira at dusk, three dates first, chebakia sticky with honey, and a horn in the alley before dawn."
 date: "2026-11-12"

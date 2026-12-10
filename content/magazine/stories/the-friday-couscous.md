@@ -1,4 +1,5 @@
 ---
+draft: true   # parked 10 Dec 2026: Moroccan food is Zfriti's ground; Spice Hanout writes the expat home kitchen
 title: "The Friday couscous"
 dek: "Steamed three times, piled into one dish, timed to the minute the men walk back from the mosque. The one lunch nobody misses."
 date: "2026-11-04"

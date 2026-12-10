@@ -1,4 +1,5 @@
 ---
+draft: true   # parked 10 Dec 2026: Moroccan food is Zfriti's ground; Spice Hanout writes the expat home kitchen
 title: "Khlii on the roof"
 dek: "Strips of meat rubbed with garlic, cumin and coriander, dried on the washing line, kept under fat for months. Then one morning, eggs."
 date: "2026-11-30"

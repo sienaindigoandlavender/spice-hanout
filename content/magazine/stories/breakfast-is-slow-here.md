@@ -1,4 +1,5 @@
 ---
+draft: true   # parked 10 Dec 2026: Moroccan food is Zfriti's ground; Spice Hanout writes the expat home kitchen
 title: "Breakfast is slow here"
 dek: "Msemen off the griddle, baghrir drinking up butter and honey, amlou in a saucer and tea going round. A Moroccan morning takes its time."
 date: "2026-11-18"

@@ -1,4 +1,5 @@
 ---
+draft: true   # parked 10 Dec 2026: Moroccan food is Zfriti's ground; Spice Hanout writes the expat home kitchen
 title: "The sugar loaf"
 dek: "A white cone, a little hammer, a lidded box. In Morocco the sweetest news still arrives in the shape of a mountain."
 date: "2026-11-26"

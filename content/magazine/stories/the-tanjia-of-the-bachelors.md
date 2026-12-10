@@ -1,4 +1,5 @@
 ---
+draft: true   # parked 10 Dec 2026: Moroccan food is Zfriti's ground; Spice Hanout writes the expat home kitchen
 title: "The tanjia of the bachelors"
 dek: "A clay urn, a fistful of cumin, a paper lid tied with string, and a fire under the hammam doing the cooking all day."
 date: "2026-11-16"

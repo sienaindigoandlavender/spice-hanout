@@ -1,4 +1,5 @@
 ---
+draft: true   # parked 10 Dec 2026: Moroccan food is Zfriti's ground; Spice Hanout writes the expat home kitchen
 title: "Why we eat from one dish"
 dek: "One tagine, six people, and a quiet rule about whose side is whose. The meat in the middle waits until the very end."
 date: "2026-11-10"

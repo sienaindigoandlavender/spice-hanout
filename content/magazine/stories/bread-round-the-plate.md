@@ -1,4 +1,5 @@
 ---
+draft: true   # parked 10 Dec 2026: Moroccan food is Zfriti's ground; Spice Hanout writes the expat home kitchen
 title: "Bread round the plate"
 dek: "In Morocco the bread is the fork, the spoon and the last course."
 date: 2026-11-01

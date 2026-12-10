@@ -1,4 +1,5 @@
 ---
+draft: true   # parked 10 Dec 2026: Moroccan food is Zfriti's ground; Spice Hanout writes the expat home kitchen
 title: "Carrots with cumin"
 dek: "The salad on every Moroccan lunch table, soft, sharp and smelling of cumin."
 date: 2026-10-25

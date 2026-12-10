@@ -1,4 +1,5 @@
 ---
+draft: true   # parked 10 Dec 2026: Moroccan food is Zfriti's ground; Spice Hanout writes the expat home kitchen
 title: "Tea poured from a height"
 dek: "Three glasses, a loaf of sugar, a fistful of mint and an arm raised high. Nobody leaves a Moroccan house before the tea."
 date: "2026-11-06"

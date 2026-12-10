@@ -1,4 +1,5 @@
 ---
+draft: true   # parked 10 Dec 2026: Moroccan food is Zfriti's ground; Spice Hanout writes the expat home kitchen
 title: "The harira stall"
 dek: "A pot the size of a drum, a ladle, a bench, a saucer of dates. The medina's evening soup, any night of the year."
 date: "2026-12-04"

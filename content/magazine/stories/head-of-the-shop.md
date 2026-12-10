@@ -1,4 +1,5 @@
 ---
+draft: true   # parked 10 Dec 2026: Moroccan food is Zfriti's ground; Spice Hanout writes the expat home kitchen
 title: "The head of the shop"
 dek: "Ras el hanout means \"head of the shop\". Every merchant's version is different, and every one is the best."
 date: 2026-10-31

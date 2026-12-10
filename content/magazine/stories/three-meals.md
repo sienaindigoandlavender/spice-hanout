@@ -1,4 +1,5 @@
 ---
+draft: true   # parked 10 Dec 2026: Moroccan food is Zfriti's ground; Spice Hanout writes the expat home kitchen
 title: "Three meals that never look alike"
 dek: "A Moroccan day has three tempos. Our blends follow them."
 date: 2026-11-02

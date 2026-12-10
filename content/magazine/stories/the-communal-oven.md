@@ -1,4 +1,5 @@
 ---
+draft: true   # parked 10 Dec 2026: Moroccan food is Zfriti's ground; Spice Hanout writes the expat home kitchen
 title: "The communal oven"
 dek: "A tray of raw dough on a child's head, a fire at the end of the derb, and a baker who knows every family's bread by sight."
 date: "2026-11-14"

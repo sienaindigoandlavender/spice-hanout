@@ -1,4 +1,5 @@
 ---
+draft: true   # parked 10 Dec 2026: Moroccan food is Zfriti's ground; Spice Hanout writes the expat home kitchen
 title: "The keskas and the potter"
 dek: "A clay basket full of holes, a wooden dish worn smooth by palms, and the hands that made them long before the couscous was rolled."
 date: "2026-11-24"

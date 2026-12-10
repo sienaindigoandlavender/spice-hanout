@@ -1,4 +1,5 @@
 ---
+draft: true   # parked 10 Dec 2026: Moroccan food is Zfriti's ground; Spice Hanout writes the expat home kitchen
 title: "The spice souk at dusk"
 dek: "Rahba Kedima as the light goes: a scoop of cumin, a twist of paper, and the whole medina walking home hungry."
 date: "2026-11-08"
