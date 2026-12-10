@@ -50,7 +50,7 @@ export default function Header() {
         </Link>
         <div className="flex items-center justify-end gap-5 text-[14px]">
           {SHOW_FR && <Link href={twinOf(path)} hrefLang={fr ? "en" : "fr"} className="font-mono text-[12px] uppercase hover:underline underline-offset-4">{fr ? "EN" : "FR"}</Link>}
-          <Link href={fr ? "/fr/panier" : "/basket"} className="font-mono text-[10px] uppercase tracking-[0.12em] hover:underline underline-offset-4 sm:text-[12px] sm:tracking-[0.14em]"><BasketCount fr={fr} /></Link>
+          <Link href={fr ? "/fr/panier" : "/basket"} className="transition-opacity hover:opacity-70"><BasketCount fr={fr} /></Link>
         </div>
       </div>
       <nav className="relative border-y border-ink/90" onMouseLeave={() => setOpen(false)}>

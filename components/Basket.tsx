@@ -27,11 +27,28 @@ export function BasketProvider({ children }: { children: React.ReactNode }) {
 
 export const useBasket = () => useContext(Ctx);
 
+// The basket icon (Jacqueline, 10 Dec 2026): flat, geometric, ours alone (not the woven basket of Zfriti or I&L).
+// A trapezoid body in navy, a thin arc handle, one vanilla slot; the count in a small navy circle.
+export function BasketIcon({ className = "h-8 w-8" }: { className?: string }) {
+  return (
+    <svg viewBox="0 0 32 32" className={className} aria-hidden="true">
+      <path d="M9.5 12.5a6.5 6.5 0 0 1 13 0" fill="none" stroke="currentColor" strokeWidth="1.6" />
+      <path d="M4 12.5h24l-2.6 14H6.6z" fill="currentColor" />
+      <path d="M8 17.5h16" stroke="var(--color-bone)" strokeWidth="1.4" />
+    </svg>
+  );
+}
+
 export function BasketCount({ fr = true }: { fr?: boolean }) {
   const { lines } = useBasket();
   const n = lines.reduce((s, l) => s + l.qty, 0);
   const word = fr ? "Panier" : "Basket";
-  return <>{n > 0 ? `${word} (${n})` : word}</>;
+  return (
+    <span className="relative inline-flex text-navy" aria-label={n > 0 ? `${word}, ${n}` : word} title={word}>
+      <BasketIcon />
+      {n > 0 && <span className="absolute -right-2 -top-1.5 flex h-[18px] min-w-[18px] items-center justify-center rounded-full bg-navy px-1 font-sans text-[10px] leading-none text-bone">{n}</span>}
+    </span>
+  );
 }
 
 export function AddButton({ handle, price, fr = true, small = false }: { handle: string; price?: number; fr?: boolean; small?: boolean }) {
