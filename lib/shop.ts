@@ -37,6 +37,7 @@ export const AISLES: { key: string; fr: string; en: string; frWhat: string; enWh
   { key: "simples", fr: "Épices et herbes", en: "Single spices and herbs", frWhat: "Cumin en graines ou moulu, curcuma, paprika, origan", enWhat: "Cumin seeds or ground, turmeric, paprika, oregano", live: false },
   { key: "fruits-secs", fr: "Fruits secs", en: "Dried fruit", frWhat: "Dattes, figues, abricots, raisins", enWhat: "Dates, figs, apricots, raisins", live: false },
   { key: "noix", fr: "Noix et graines", en: "Nuts and seeds", frWhat: "Pistaches, amandes, cacahuètes, sésame, graines de courge", enWhat: "Pistachios, almonds, peanuts, sesame, pumpkin seeds", live: false },
+  { key: "snacks", fr: "À grignoter", en: "Snacks", frWhat: "Amandes barbecue, amandes au romarin, et d'autres à venir", enWhat: "Barbecue almonds, rosemary almonds, and more to come", live: false },
   { key: "granola", fr: "Granola", en: "Granola", frWhat: "Pour le matin, avec du yaourt ou du lait", enWhat: "For breakfast, with yoghurt or milk", live: false },
   { key: "epicerie", fr: "L'épicerie", en: "The pantry", frWhat: "Ce qui manque loin de chez soi", enWhat: "What you miss from home", live: false },
   { key: "plats", fr: "Plats à emporter", en: "Ready to eat", frWhat: "Cuisinés ici, à réchauffer chez vous", enWhat: "Cooked here, warmed at home", live: false },
