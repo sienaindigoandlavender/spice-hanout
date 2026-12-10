@@ -1,7 +1,6 @@
 import type { Metadata } from "next";
 import "@fontsource-variable/bodoni-moda";
-import "@fontsource-variable/dm-sans";
-import "@fontsource/dm-mono/400.css";
+import "@fontsource-variable/jost";
 import "./globals.css";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";

@@ -11,7 +11,7 @@ const T = {
   en: {
     kicker: "Fine grocery · Marrakech",
     title: <>The taste of home, <em>in Marrakech.</em></>,
-    intro: "Spice blends from the kitchens of the world, ground in small batches in Marrakech. Za'atar for breakfast, garam masala for Sunday, Montréal steak spice for those who have been missing it.",
+    intro: "Spice blends from the kitchens of the world, freshly ground in Marrakech. Za'atar for breakfast, garam masala for Sunday, Montréal steak spice for those who have been missing it.",
     shop: "Shop the spices",
     delivery: "Delivery and payment",
     aislesKicker: "The aisles",
@@ -28,7 +28,7 @@ const T = {
   fr: {
     kicker: "Épicerie fine · Marrakech",
     title: <>Le goût de chez soi, <em>à Marrakech.</em></>,
-    intro: "Des mélanges d'épices venus des cuisines du monde, moulus en petites quantités à Marrakech. Le zaatar du petit-déjeuner, le garam masala du dimanche, les épices à steak de Montréal pour ceux qui en rêvent.",
+    intro: "Des mélanges d'épices venus des cuisines du monde, moulus frais à Marrakech. Le zaatar du petit-déjeuner, le garam masala du dimanche, les épices à steak de Montréal pour ceux qui en rêvent.",
     shop: "Voir les épices",
     delivery: "Livraison et paiement",
     aislesKicker: "Les rayons",

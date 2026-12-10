@@ -10,8 +10,8 @@
   --color-clay: #0E1A33; /* hovers: the navy, deeper */
   --color-navy: #1B2A4E; /* Spice Hanout's own colour (10 Dec 2026): bars, buttons, fills; never Zfriti's oat and clay */
   --font-display: "Bodoni Moda Variable", Georgia, serif;
-  --font-sans: "DM Sans Variable", system-ui, sans-serif;
-  --font-mono: "DM Mono", ui-monospace, monospace;
+  --font-sans: "Jost Variable", "Futura", system-ui, sans-serif; /* Parisian 1930s signage, not Brooklyn (10 Dec 2026) */
+  --font-mono: "Jost Variable", "Futura", system-ui, sans-serif; /* labels: spaced capitals in Jost, no typewriter */
 }
 
 *, *::before, *::after { border-radius: 0 !important; }

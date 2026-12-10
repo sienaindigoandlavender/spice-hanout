@@ -39,7 +39,7 @@ export default function Label({ b, size = "card", face = "front", uid = "" }: { 
             <span>{b.weight}</span><span className="text-end">{HOUR[b.moment]}</span>
             <span>No. ______</span><span className="text-end">Best before ______</span>
           </div>
-          <p className="mt-[4%] text-[0.6em] leading-[1.35]">Ground in small batches in Marrakech. Keep it dry, closed and away from the stove. Food, not medicine.</p>
+          <p className="mt-[4%] text-[0.6em] leading-[1.35]">Freshly ground in Marrakech. Keep it dry, closed and away from the stove. Food, not medicine.</p>
           <p className="mt-[2%] font-mono text-[0.58em]">spicehanout.com</p>
         </div>
       </div>
