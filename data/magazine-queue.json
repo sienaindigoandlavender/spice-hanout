@@ -2,11 +2,6 @@
   "_how": "The editor writes one piece a day from the top of stories (timely pieces first, see 'when'), then moves it to done with the date. Expat home kitchen only (docs/magazine-editor.md). Recipes with quantities go to recipes_for_jacqueline.",
   "stories": [
     {
-      "slug": "mulled-and-merry",
-      "when": "publish by 18 Dec",
-      "angle": "The smell of a northern December in a Marrakech flat: spiced drinks without the pub, chai as the warm cup, gingerbread spices. Blends: chai, pumpkin-pie."
-    },
-    {
       "slug": "new-year-snacks",
       "when": "publish by 28 Dec",
       "angle": "A New Year's Eve spread from home: ranch dip, everything-bagel crackers, spiced nuts, dukkah with good oil. Blends: ranch, montreal-bagel, dukkah."
@@ -312,6 +307,11 @@
       "slug": "christmas-dinner-in-marrakech",
       "kind": "stories",
       "date": "2026-12-11"
+    },
+    {
+      "slug": "mulled-and-merry",
+      "kind": "stories",
+      "date": "2026-12-12"
     }
   ],
   "parked_moroccan_ideas": [
@@ -356,6 +356,8 @@
     "Everything-bagel crackers from local flatbread",
     "Chai concentrate for the fridge",
     "Christmas turkey crown rubbed with Montréal steak spice and butter, for a small gas oven (Montréal Steak)",
-    "Pumpkin pie from roasted market squash (Pumpkin Pie)"
+    "Pumpkin pie from roasted market squash (Pumpkin Pie)",
+    "Spiced clementine and pomegranate pot, alcohol-free with an optional red-wine pan (Pumpkin Pie)",
+    "Gingerbread likenesses of the dinner guests, and stovetop chai with whole spices (Pumpkin Pie, Chai)"
   ]
 }
